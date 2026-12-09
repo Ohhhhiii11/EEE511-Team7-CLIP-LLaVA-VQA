@@ -10,33 +10,20 @@ The evaluation includes three experiments:
 
 The dataset contains five question types: Color, Counting, Object, Action, and Location, with 100 questions per category.
 
-# Project Structure
+## Project Structure
 
-# data/
+### data/
 
 - vqa_mixed_500.json — Final balanced 500-question VQAv2 subset
-- images/ — Images used in the evaluation
-- vqav2/ — VQAv2 validation questions and annotations required for dataset construction and Official VQA scoring (not included; download from the official VQAv2 dataset).
-
-# scripts/
-
-- build_vqa_mixed_500.py — Dataset Preparation: filters VQAv2 validation questions into five categories and selects 100 questions per category. It then generates three type-specific distractors for each correct answer and saves the final 500-question dataset.
-- eval_clip_mixed.py — E1: Runs CLIP multiple-choice evaluation.
-- eval_llava_mixed_mc.py — E2: Runs LLaVA multiple-choice evaluation.
-- eval_llava_mixed_open.py — E3: Runs LLaVA open-ended evaluation.
-- score_llava_open_final.py — Computes official VQA accuracy for E3 open-ended predictions.
-- summarize_final_results.py — Summarizes the final experimental results from E1, E2 and E3.
-- make_final_figures.py — Generates figures used for result visualization.
-
-# results/
+- images/ — Images used in the evaluation# results/
 
 Contains model predictions, evaluation scores, and the final result summary.
 
-# figures/
+### figures/
 
 Contains figures generated from the experimental results.
 
-# Evaluation Pipeline
+### Evaluation Pipeline
 
 1. Build a balanced 500-question subset from VQAv2.
 2. Evaluate CLIP using four candidate answers.
@@ -45,13 +32,13 @@ Contains figures generated from the experimental results.
 5. Compute official VQA accuracy for the open-ended predictions.
 6. Summarize and visualize the final results.
 
-# Main Results
+## Main Results
 
 - CLIP multiple-choice accuracy(E1): 69.6%
 - LLaVA multiple-choice accuracy(E2): 83.8%
 - LLaVA open-ended Official VQA Accuracy(E3): 74.5%
 
-# Running notes
+## Running notes
 
 The required LLaVA environment and Python dependencies should be installed before running the evaluation scripts.
 
@@ -61,7 +48,7 @@ E2 and E3 use LLaVA-1.5-7B (liuhaotian/llava-v1.5-7b). E1 uses CLIP ViT-B/32 (op
 
 Model outputs may vary depending on the environment, model version, and generation settings. The files in results/ contain the final experimental runs used in our report.
 
-# How to run
+## How to run
 
 Run the scripts from the project root directory in the following order:
 1. build_vqa_mixed_500.py — Prepare the 500-question dataset.
