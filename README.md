@@ -12,14 +12,14 @@ The dataset contains five question types: Color, Counting, Object, Action, and L
 
 ## Project Structure
 
-### data/
+### data
 
 - vqa_mixed_500.json — Final balanced 500-question VQAv2 subset
 - images/ — Images used in the evaluation# results/
 
 Contains model predictions, evaluation scores, and the final result summary.
 
-### figures/
+### figures
 
 Contains figures generated from the experimental results.
 
