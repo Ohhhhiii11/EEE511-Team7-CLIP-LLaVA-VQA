@@ -2,73 +2,39 @@
 EEE 511 FINAL PROJECT - RESULTS SUMMARY
 ======================================================================
 
-======================================================================
 E1: CLIP MULTIPLE-CHOICE VQA
-======================================================================
-
+----------------------------------------------------------------------
 Overall Accuracy: 69.6%
+Color     : 54.0%
+Counting  : 48.0%
+Object    : 79.0%
+Action    : 90.0%
+Location  : 77.0%
 
-Results by Question Type:
-Color: 54.0%
-Counting: 48.0%
-Object: 79.0%
-Action: 90.0%
-Location: 77.0%
-
-======================================================================
 E2: LLAVA MULTIPLE-CHOICE VQA
-======================================================================
-
+----------------------------------------------------------------------
 Overall Accuracy: 83.8%
-
-Results by Question Type:
-Color: 83.0%
-Counting: 56.0%
-Object: 94.0%
-Action: 94.0%
-Location: 92.0%
+Color     : 83.0%
+Counting  : 56.0%
+Object    : 94.0%
+Action    : 94.0%
+Location  : 92.0%
 
 LLaVA improvement over CLIP: +14.2 percentage points
 
-======================================================================
 E1 VS. E2: MODEL COMPARISON
-======================================================================
+----------------------------------------------------------------------
+Color     : CLIP 54.0% | LLaVA 83.0% | Difference +29.0 points
+Counting  : CLIP 48.0% | LLaVA 56.0% | Difference +8.0 points
+Object    : CLIP 79.0% | LLaVA 94.0% | Difference +15.0 points
+Action    : CLIP 90.0% | LLaVA 94.0% | Difference +4.0 points
+Location  : CLIP 77.0% | LLaVA 92.0% | Difference +15.0 points
 
-Color: CLIP 54.0% | LLaVA 83.0% | Difference +29.0 points
-Counting: CLIP 48.0% | LLaVA 56.0% | Difference +8.0 points
-Object: CLIP 79.0% | LLaVA 94.0% | Difference +15.0 points
-Action: CLIP 90.0% | LLaVA 94.0% | Difference +4.0 points
-Location: CLIP 77.0% | LLaVA 92.0% | Difference +15.0 points
-
-LLaVA outperformed CLIP in all five question categories.
-Color showed the largest improvement (+29 percentage points).
-Counting was the weakest multiple-choice category for both models.
-
-======================================================================
 E3: LLAVA OPEN-ENDED VQA
-======================================================================
-
+----------------------------------------------------------------------
 Overall Official VQA Accuracy: 74.5%
-
-Results by Question Type:
-Color: 87.9%
-Counting: 62.1%
-Object: 75.3%
-Action: 82.6%
-Location: 64.7%
-
-Color achieved the highest open-ended Official VQA Accuracy.
-Counting and Location showed lower performance in the open-ended setting.
-
-======================================================================
-MAIN TAKEAWAYS
-======================================================================
-
-1. LLaVA outperformed CLIP in the matched multiple-choice setting.
-   CLIP: 69.6% | LLaVA: 83.8%.
-
-2. LLaVA also performed well without candidate answer choices.
-   Open-ended Official VQA Accuracy: 74.5%.
-
-3. Performance varied across question categories.
-   Counting remained challenging, while Color achieved the highest open-ended score.
+Color     : 87.9%
+Counting  : 62.1%
+Object    : 75.3%
+Action    : 82.6%
+Location  : 64.7%

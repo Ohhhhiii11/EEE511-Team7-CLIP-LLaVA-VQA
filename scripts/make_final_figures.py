@@ -1,4 +1,6 @@
+import json
 from pathlib import Path
+from collections import defaultdict
 
 import matplotlib.pyplot as plt
 import numpy as np
@@ -8,22 +10,54 @@ import numpy as np
 # Paths
 # ============================================================
 
-# Automatically locate the project root directory
 PROJECT_DIR = Path(__file__).resolve().parent.parent
+RESULTS_DIR = PROJECT_DIR / "results"
+FIGURES_DIR = PROJECT_DIR / "figures"
 
-FIGURES = PROJECT_DIR / "figures"
-
-FIGURES.mkdir(
+FIGURES_DIR.mkdir(
     parents=True,
     exist_ok=True
 )
 
+CLIP_FILE = (
+    RESULTS_DIR
+    / "clip_mixed_500_results.json"
+)
+
+LLAVA_MC_FILE = (
+    RESULTS_DIR
+    / "llava_mixed_mc_500_results.json"
+)
+
+LLAVA_OPEN_FILE = (
+    RESULTS_DIR
+    / "llava_open_500_official_scores.json"
+)
+
 
 # ============================================================
-# Question Categories
+# Load Results
 # ============================================================
+
+def load_json(path):
+    with open(path, "r") as f:
+        return json.load(f)
+
+
+clip_results = load_json(CLIP_FILE)
+llava_mc_results = load_json(LLAVA_MC_FILE)
+llava_open_results = load_json(LLAVA_OPEN_FILE)
+
 
 categories = [
+    "color",
+    "counting",
+    "object",
+    "action",
+    "location"
+]
+
+category_labels = [
     "Color",
     "Counting",
     "Object",
@@ -33,28 +67,138 @@ categories = [
 
 
 # ============================================================
+# Calculate Multiple-Choice Accuracy
+# ============================================================
+
+def calculate_mc_accuracy(results):
+
+    total = len(results)
+
+    total_correct = sum(
+        1
+        for item in results
+        if item["correct"]
+    )
+
+    type_correct = defaultdict(int)
+    type_total = defaultdict(int)
+
+    for item in results:
+
+        question_type = item["type"]
+
+        type_total[question_type] += 1
+
+        if item["correct"]:
+            type_correct[question_type] += 1
+
+    overall = (
+        total_correct / total * 100
+        if total
+        else 0
+    )
+
+    by_type = []
+
+    for question_type in categories:
+
+        count = type_total[question_type]
+
+        accuracy = (
+            type_correct[question_type]
+            / count
+            * 100
+            if count
+            else 0
+        )
+
+        by_type.append(
+            accuracy
+        )
+
+    return overall, by_type
+
+
+clip_overall, clip_scores = (
+    calculate_mc_accuracy(
+        clip_results
+    )
+)
+
+llava_mc_overall, llava_scores = (
+    calculate_mc_accuracy(
+        llava_mc_results
+    )
+)
+
+
+# ============================================================
+# Calculate Open-Ended Official VQA Accuracy
+# ============================================================
+
+def calculate_open_accuracy(results):
+
+    total = len(results)
+
+    overall = (
+        sum(
+            item["official_vqa_accuracy"]
+            for item in results
+        )
+        / total
+        * 100
+        if total
+        else 0
+    )
+
+    type_scores = defaultdict(float)
+    type_total = defaultdict(int)
+
+    for item in results:
+
+        question_type = item["type"]
+
+        type_scores[question_type] += (
+            item["official_vqa_accuracy"]
+        )
+
+        type_total[question_type] += 1
+
+    by_type = []
+
+    for question_type in categories:
+
+        count = type_total[question_type]
+
+        accuracy = (
+            type_scores[question_type]
+            / count
+            * 100
+            if count
+            else 0
+        )
+
+        by_type.append(
+            accuracy
+        )
+
+    return overall, by_type
+
+
+llava_open_overall, official_vqa_scores = (
+    calculate_open_accuracy(
+        llava_open_results
+    )
+)
+
+
+# ============================================================
 # Figure 1
 # E1 vs. E2: CLIP vs. LLaVA Multiple-Choice VQA
 # ============================================================
 
-clip_scores = [
-    54,
-    48,
-    79,
-    90,
-    77
-]
-
-llava_scores = [
-    83,
-    56,
-    94,
-    94,
-    92
-]
-
 x = np.arange(
-    len(categories)
+    len(category_labels)
 )
 
 width = 0.36
@@ -83,7 +227,9 @@ ax.set_ylabel(
 
 ax.set_title(
     "CLIP vs. LLaVA on Multiple-Choice VQA\n"
-    "Overall Accuracy: CLIP 69.6% vs. LLaVA 83.8%"
+    f"Overall Accuracy: "
+    f"CLIP {clip_overall:.1f}% vs. "
+    f"LLaVA {llava_mc_overall:.1f}%"
 )
 
 ax.set_xticks(
@@ -91,7 +237,7 @@ ax.set_xticks(
 )
 
 ax.set_xticklabels(
-    categories
+    category_labels
 )
 
 ax.set_ylim(
@@ -115,13 +261,13 @@ ax.bar_label(
 
 fig.tight_layout()
 
-path = (
-    FIGURES
+figure1_path = (
+    FIGURES_DIR
     / "clip_vs_llava_by_type.png"
 )
 
 plt.savefig(
-    path,
+    figure1_path,
     dpi=300,
     bbox_inches="tight"
 )
@@ -130,7 +276,7 @@ plt.close()
 
 print(
     "Saved:",
-    path
+    figure1_path
 )
 
 
@@ -139,18 +285,8 @@ print(
 # E3: LLaVA Open-Ended Official VQA Accuracy
 # ============================================================
 
-official_vqa_scores = [
-    87.9,
-    62.1,
-    75.3,
-    82.6,
-    64.7
-]
-
-overall_vqa_accuracy = 74.5
-
 x = np.arange(
-    len(categories)
+    len(category_labels)
 )
 
 fig, ax = plt.subplots(
@@ -170,7 +306,8 @@ ax.set_ylabel(
 
 ax.set_title(
     "LLaVA Open-Ended VQA Performance by Question Type\n"
-    "Overall Official VQA Accuracy: 74.5%"
+    f"Overall Official VQA Accuracy: "
+    f"{llava_open_overall:.1f}%"
 )
 
 ax.set_xticks(
@@ -178,7 +315,7 @@ ax.set_xticks(
 )
 
 ax.set_xticklabels(
-    categories
+    category_labels
 )
 
 ax.set_ylim(
@@ -193,23 +330,23 @@ ax.bar_label(
 )
 
 ax.axhline(
-    y=overall_vqa_accuracy,
+    y=llava_open_overall,
     linestyle="--",
     linewidth=1.5,
-    label="Overall: 74.5%"
+    label=f"Overall: {llava_open_overall:.1f}%"
 )
 
 ax.legend()
 
 fig.tight_layout()
 
-path = (
-    FIGURES
+figure2_path = (
+    FIGURES_DIR
     / "llava_open_scores_by_type.png"
 )
 
 plt.savefig(
-    path,
+    figure2_path,
     dpi=300,
     bbox_inches="tight"
 )
@@ -218,5 +355,29 @@ plt.close()
 
 print(
     "Saved:",
-    path
+    figure2_path
+)
+
+
+# ============================================================
+# Final Summary
+# ============================================================
+
+print(
+    "\nFinal Results:"
+)
+
+print(
+    f"E1 - CLIP MC: "
+    f"{clip_overall:.1f}%"
+)
+
+print(
+    f"E2 - LLaVA MC: "
+    f"{llava_mc_overall:.1f}%"
+)
+
+print(
+    f"E3 - LLaVA Open Official VQA: "
+    f"{llava_open_overall:.1f}%"
 )
