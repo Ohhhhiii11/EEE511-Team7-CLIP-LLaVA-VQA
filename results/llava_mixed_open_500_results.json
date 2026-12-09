@@ -1,0 +1,4002 @@
+[
+    {
+        "question_id": 116370002,
+        "image_id": 116370,
+        "type": "object",
+        "question": "This animal is often used to depict what \"big tent\" entertainment?",
+        "ground_truth": "circus",
+        "llava_answer": "Circus"
+    },
+    {
+        "question_id": 440842001,
+        "image_id": 440842,
+        "type": "counting",
+        "question": "How many giraffes are there?",
+        "ground_truth": "2",
+        "llava_answer": "2"
+    },
+    {
+        "question_id": 549327000,
+        "image_id": 549327,
+        "type": "location",
+        "question": "Where are the condiments located?",
+        "ground_truth": "fridge",
+        "llava_answer": "Fridge"
+    },
+    {
+        "question_id": 197774000,
+        "image_id": 197774,
+        "type": "counting",
+        "question": "How many signs are posted?",
+        "ground_truth": "4",
+        "llava_answer": "2"
+    },
+    {
+        "question_id": 19723002,
+        "image_id": 19723,
+        "type": "counting",
+        "question": "How many vegetables are seen on the table?",
+        "ground_truth": "5",
+        "llava_answer": "2"
+    },
+    {
+        "question_id": 333135000,
+        "image_id": 333135,
+        "type": "counting",
+        "question": "How many stories is this bus?",
+        "ground_truth": "2",
+        "llava_answer": "2"
+    },
+    {
+        "question_id": 6719001,
+        "image_id": 6719,
+        "type": "action",
+        "question": "What is the person doing?",
+        "ground_truth": "sitting",
+        "llava_answer": "Sitting"
+    },
+    {
+        "question_id": 417023004,
+        "image_id": 417023,
+        "type": "location",
+        "question": "Where are these people?",
+        "ground_truth": "wedding",
+        "llava_answer": "Wedding"
+    },
+    {
+        "question_id": 128058003,
+        "image_id": 128058,
+        "type": "color",
+        "question": "What color is his hat?",
+        "ground_truth": "white",
+        "llava_answer": "White"
+    },
+    {
+        "question_id": 141882004,
+        "image_id": 141882,
+        "type": "location",
+        "question": "Where is the picture taken?",
+        "ground_truth": "airport",
+        "llava_answer": "Airport"
+    },
+    {
+        "question_id": 237517000,
+        "image_id": 237517,
+        "type": "location",
+        "question": "Where is the meal being eaten?",
+        "ground_truth": "outside",
+        "llava_answer": "Outside"
+    },
+    {
+        "question_id": 145727004,
+        "image_id": 145727,
+        "type": "color",
+        "question": "What color is the bench?",
+        "ground_truth": "brown",
+        "llava_answer": "Brown"
+    },
+    {
+        "question_id": 459922000,
+        "image_id": 459922,
+        "type": "object",
+        "question": "Is the animal pooping?",
+        "ground_truth": "yes",
+        "llava_answer": "Yes"
+    },
+    {
+        "question_id": 190515001,
+        "image_id": 190515,
+        "type": "color",
+        "question": "What color are the buildings?",
+        "ground_truth": "brown",
+        "llava_answer": "Brown"
+    },
+    {
+        "question_id": 115182009,
+        "image_id": 115182,
+        "type": "location",
+        "question": "Where are the zebras heading?",
+        "ground_truth": "left",
+        "llava_answer": "To water"
+    },
+    {
+        "question_id": 87567004,
+        "image_id": 87567,
+        "type": "color",
+        "question": "What color is the back wall?",
+        "ground_truth": "white",
+        "llava_answer": "White"
+    },
+    {
+        "question_id": 128907000,
+        "image_id": 128907,
+        "type": "counting",
+        "question": "How many light fixtures appear in this scene?",
+        "ground_truth": "8",
+        "llava_answer": "2"
+    },
+    {
+        "question_id": 460675002,
+        "image_id": 460675,
+        "type": "object",
+        "question": "What is holding the bowl?",
+        "ground_truth": "hand",
+        "llava_answer": "Hand"
+    },
+    {
+        "question_id": 488539000,
+        "image_id": 488539,
+        "type": "counting",
+        "question": "How many suitcases have a handle extended upward?",
+        "ground_truth": "1",
+        "llava_answer": "1"
+    },
+    {
+        "question_id": 71306005,
+        "image_id": 71306,
+        "type": "action",
+        "question": "What is the man doing?",
+        "ground_truth": "cooking",
+        "llava_answer": "Cooking"
+    },
+    {
+        "question_id": 374062003,
+        "image_id": 374062,
+        "type": "object",
+        "question": "Is this a normal way of holding a frisbee?",
+        "ground_truth": "no",
+        "llava_answer": "No"
+    },
+    {
+        "question_id": 372043002,
+        "image_id": 372043,
+        "type": "location",
+        "question": "Where is the person surfing?",
+        "ground_truth": "ocean",
+        "llava_answer": "Ocean"
+    },
+    {
+        "question_id": 14271007,
+        "image_id": 14271,
+        "type": "counting",
+        "question": "How many animals are in this photo?",
+        "ground_truth": "2",
+        "llava_answer": "2"
+    },
+    {
+        "question_id": 481793001,
+        "image_id": 481793,
+        "type": "action",
+        "question": "What is she doing?",
+        "ground_truth": "surfing",
+        "llava_answer": "Surfing"
+    },
+    {
+        "question_id": 207860002,
+        "image_id": 207860,
+        "type": "object",
+        "question": "Are the animals in their natural habitat?",
+        "ground_truth": "no",
+        "llava_answer": "No"
+    },
+    {
+        "question_id": 506095000,
+        "image_id": 506095,
+        "type": "location",
+        "question": "Where is the phone?",
+        "ground_truth": "desk",
+        "llava_answer": "On desk"
+    },
+    {
+        "question_id": 358923002,
+        "image_id": 358923,
+        "type": "object",
+        "question": "What is the woman holding?",
+        "ground_truth": "cell phone",
+        "llava_answer": "Umbrella"
+    },
+    {
+        "question_id": 58137006,
+        "image_id": 58137,
+        "type": "object",
+        "question": "What is on the girl's back?",
+        "ground_truth": "flower",
+        "llava_answer": "Umbrella"
+    },
+    {
+        "question_id": 238700002,
+        "image_id": 238700,
+        "type": "object",
+        "question": "What is the likely relationship of these animals?",
+        "ground_truth": "friends",
+        "llava_answer": "Parent and child"
+    },
+    {
+        "question_id": 390190008,
+        "image_id": 390190,
+        "type": "location",
+        "question": "Where is the toothbrush?",
+        "ground_truth": "in holder",
+        "llava_answer": "Counter"
+    },
+    {
+        "question_id": 369259002,
+        "image_id": 369259,
+        "type": "object",
+        "question": "What is on the counter?",
+        "ground_truth": "food",
+        "llava_answer": "Food"
+    },
+    {
+        "question_id": 196574002,
+        "image_id": 196574,
+        "type": "action",
+        "question": "What is the man doing?",
+        "ground_truth": "surfing",
+        "llava_answer": "Surfing"
+    },
+    {
+        "question_id": 428985001,
+        "image_id": 428985,
+        "type": "object",
+        "question": "What is the child holding?",
+        "ground_truth": "umbrella",
+        "llava_answer": "Umbrella"
+    },
+    {
+        "question_id": 402765002,
+        "image_id": 402765,
+        "type": "location",
+        "question": "Where is the remote?",
+        "ground_truth": "in hand",
+        "llava_answer": "Hand"
+    },
+    {
+        "question_id": 516173001,
+        "image_id": 516173,
+        "type": "location",
+        "question": "Where is the woman?",
+        "ground_truth": "beach",
+        "llava_answer": "Beach"
+    },
+    {
+        "question_id": 540106001,
+        "image_id": 540106,
+        "type": "object",
+        "question": "What is the man holding?",
+        "ground_truth": "phone",
+        "llava_answer": "Phone"
+    },
+    {
+        "question_id": 442161002,
+        "image_id": 442161,
+        "type": "location",
+        "question": "Where are the people?",
+        "ground_truth": "bar",
+        "llava_answer": "Bar"
+    },
+    {
+        "question_id": 559185002,
+        "image_id": 559185,
+        "type": "object",
+        "question": "What is in the person's hand?",
+        "ground_truth": "remote",
+        "llava_answer": "Wii remote"
+    },
+    {
+        "question_id": 477826000,
+        "image_id": 477826,
+        "type": "object",
+        "question": "What kind of animals are these?",
+        "ground_truth": "cows",
+        "llava_answer": "Goats"
+    },
+    {
+        "question_id": 153061010,
+        "image_id": 153061,
+        "type": "location",
+        "question": "Where is the truck going?",
+        "ground_truth": "nowhere",
+        "llava_answer": "Nowhere"
+    },
+    {
+        "question_id": 140908001,
+        "image_id": 140908,
+        "type": "location",
+        "question": "Where is the tall building?",
+        "ground_truth": "background",
+        "llava_answer": "Background"
+    },
+    {
+        "question_id": 67536001,
+        "image_id": 67536,
+        "type": "object",
+        "question": "What is the object in the lower right hand corner?",
+        "ground_truth": "keyboard",
+        "llava_answer": "Keyboard"
+    },
+    {
+        "question_id": 107020018,
+        "image_id": 107020,
+        "type": "object",
+        "question": "What is in this meal?",
+        "ground_truth": "cake",
+        "llava_answer": "Cake"
+    },
+    {
+        "question_id": 539874003,
+        "image_id": 539874,
+        "type": "action",
+        "question": "What is the man doing?",
+        "ground_truth": "tying tie",
+        "llava_answer": "Tying tie"
+    },
+    {
+        "question_id": 246221001,
+        "image_id": 246221,
+        "type": "location",
+        "question": "Where was this donut purchased?",
+        "ground_truth": "bakery",
+        "llava_answer": "Dunkin donuts"
+    },
+    {
+        "question_id": 541538000,
+        "image_id": 541538,
+        "type": "location",
+        "question": "Where is the passport?",
+        "ground_truth": "on table",
+        "llava_answer": "On table"
+    },
+    {
+        "question_id": 432547000,
+        "image_id": 432547,
+        "type": "action",
+        "question": "What is the man doing?",
+        "ground_truth": "cutting wrapping paper",
+        "llava_answer": "Wrapping presents"
+    },
+    {
+        "question_id": 210607003,
+        "image_id": 210607,
+        "type": "object",
+        "question": "What is the object in the center?",
+        "ground_truth": "train",
+        "llava_answer": "Train"
+    },
+    {
+        "question_id": 337160000,
+        "image_id": 337160,
+        "type": "color",
+        "question": "What color are the men's helmets?",
+        "ground_truth": "red",
+        "llava_answer": "Red"
+    },
+    {
+        "question_id": 521282009,
+        "image_id": 521282,
+        "type": "object",
+        "question": "What is round objects?",
+        "ground_truth": "flowers",
+        "llava_answer": "Flowers"
+    },
+    {
+        "question_id": 388267000,
+        "image_id": 388267,
+        "type": "color",
+        "question": "What color are the clouds?",
+        "ground_truth": "white",
+        "llava_answer": "Gray"
+    },
+    {
+        "question_id": 185773006,
+        "image_id": 185773,
+        "type": "color",
+        "question": "What color are the cat's eyes?",
+        "ground_truth": "yellow",
+        "llava_answer": "Green"
+    },
+    {
+        "question_id": 140636013,
+        "image_id": 140636,
+        "type": "counting",
+        "question": "How many birds are there?",
+        "ground_truth": "2",
+        "llava_answer": "2"
+    },
+    {
+        "question_id": 211618001,
+        "image_id": 211618,
+        "type": "counting",
+        "question": "How many cows?",
+        "ground_truth": "2",
+        "llava_answer": "2"
+    },
+    {
+        "question_id": 428454002,
+        "image_id": 428454,
+        "type": "action",
+        "question": "What is the person doing?",
+        "ground_truth": "snowboarding",
+        "llava_answer": "Flying kite"
+    },
+    {
+        "question_id": 9236005,
+        "image_id": 9236,
+        "type": "counting",
+        "question": "How many knobs are on the cabinets?",
+        "ground_truth": "1",
+        "llava_answer": "2"
+    },
+    {
+        "question_id": 176232002,
+        "image_id": 176232,
+        "type": "color",
+        "question": "What color is the vase?",
+        "ground_truth": "brown",
+        "llava_answer": "Brown"
+    },
+    {
+        "question_id": 125211002,
+        "image_id": 125211,
+        "type": "color",
+        "question": "What color is the zebra's eyelids?",
+        "ground_truth": "black",
+        "llava_answer": "Black"
+    },
+    {
+        "question_id": 65239006,
+        "image_id": 65239,
+        "type": "color",
+        "question": "What color is the ground?",
+        "ground_truth": "white",
+        "llava_answer": "White"
+    },
+    {
+        "question_id": 296353005,
+        "image_id": 296353,
+        "type": "location",
+        "question": "Where is the number 61?",
+        "ground_truth": "nowhere",
+        "llava_answer": "On bus"
+    },
+    {
+        "question_id": 440522000,
+        "image_id": 440522,
+        "type": "object",
+        "question": "Is the man holding a bagel in his hand?",
+        "ground_truth": "no",
+        "llava_answer": "No"
+    },
+    {
+        "question_id": 539938001,
+        "image_id": 539938,
+        "type": "color",
+        "question": "What color is the train?",
+        "ground_truth": "red",
+        "llava_answer": "Red"
+    },
+    {
+        "question_id": 59540002,
+        "image_id": 59540,
+        "type": "color",
+        "question": "What color are the remotes?",
+        "ground_truth": "white",
+        "llava_answer": "White"
+    },
+    {
+        "question_id": 524280002,
+        "image_id": 524280,
+        "type": "counting",
+        "question": "How many cats?",
+        "ground_truth": "1",
+        "llava_answer": "1"
+    },
+    {
+        "question_id": 5247000,
+        "image_id": 5247,
+        "type": "counting",
+        "question": "How many stripes are on the man's shirt?",
+        "ground_truth": "9",
+        "llava_answer": "12"
+    },
+    {
+        "question_id": 523096000,
+        "image_id": 523096,
+        "type": "counting",
+        "question": "How many lamps?",
+        "ground_truth": "1",
+        "llava_answer": "1"
+    },
+    {
+        "question_id": 57814015,
+        "image_id": 57814,
+        "type": "color",
+        "question": "What color is the dogs scarf?",
+        "ground_truth": "green",
+        "llava_answer": "Green"
+    },
+    {
+        "question_id": 443583001,
+        "image_id": 443583,
+        "type": "counting",
+        "question": "How many animals?",
+        "ground_truth": "1",
+        "llava_answer": "1"
+    },
+    {
+        "question_id": 375324000,
+        "image_id": 375324,
+        "type": "action",
+        "question": "What is he doing?",
+        "ground_truth": "skateboarding",
+        "llava_answer": "Skateboarding"
+    },
+    {
+        "question_id": 528595005,
+        "image_id": 528595,
+        "type": "location",
+        "question": "Where is the man on the train?",
+        "ground_truth": "front",
+        "llava_answer": "Front"
+    },
+    {
+        "question_id": 188795002,
+        "image_id": 188795,
+        "type": "location",
+        "question": "Where is this clock located?",
+        "ground_truth": "london",
+        "llava_answer": "London"
+    },
+    {
+        "question_id": 490711006,
+        "image_id": 490711,
+        "type": "location",
+        "question": "Where is the fridge?",
+        "ground_truth": "kitchen",
+        "llava_answer": "Kitchen"
+    },
+    {
+        "question_id": 1342071,
+        "image_id": 1342,
+        "type": "color",
+        "question": "What color would you say the book is?",
+        "ground_truth": "white",
+        "llava_answer": "Black"
+    },
+    {
+        "question_id": 255244006,
+        "image_id": 255244,
+        "type": "counting",
+        "question": "How many pillows are on the couch?",
+        "ground_truth": "1",
+        "llava_answer": "1"
+    },
+    {
+        "question_id": 409016002,
+        "image_id": 409016,
+        "type": "counting",
+        "question": "How many people?",
+        "ground_truth": "5",
+        "llava_answer": "3"
+    },
+    {
+        "question_id": 324158016,
+        "image_id": 324158,
+        "type": "action",
+        "question": "What is the person doing?",
+        "ground_truth": "skateboarding",
+        "llava_answer": "Skateboarding"
+    },
+    {
+        "question_id": 437609002,
+        "image_id": 437609,
+        "type": "action",
+        "question": "What is he doing to the cow?",
+        "ground_truth": "milking",
+        "llava_answer": "Milking"
+    },
+    {
+        "question_id": 94614003,
+        "image_id": 94614,
+        "type": "action",
+        "question": "What is the man doing?",
+        "ground_truth": "skiing",
+        "llava_answer": "Skiing"
+    },
+    {
+        "question_id": 398534001,
+        "image_id": 398534,
+        "type": "location",
+        "question": "Where is the racket?",
+        "ground_truth": "hand",
+        "llava_answer": "In hand"
+    },
+    {
+        "question_id": 467130002,
+        "image_id": 467130,
+        "type": "action",
+        "question": "What is the woman doing sitting on the bench?",
+        "ground_truth": "resting",
+        "llava_answer": "Reading"
+    },
+    {
+        "question_id": 504589001,
+        "image_id": 504589,
+        "type": "location",
+        "question": "Where is the frisbee?",
+        "ground_truth": "in air",
+        "llava_answer": "In air"
+    },
+    {
+        "question_id": 61564004,
+        "image_id": 61564,
+        "type": "object",
+        "question": "Can these animals find shade nearby?",
+        "ground_truth": "no",
+        "llava_answer": "Yes"
+    },
+    {
+        "question_id": 142774026,
+        "image_id": 142774,
+        "type": "location",
+        "question": "Where is the bus?",
+        "ground_truth": "on road",
+        "llava_answer": "Road"
+    },
+    {
+        "question_id": 16193000,
+        "image_id": 16193,
+        "type": "color",
+        "question": "What color is the grass?",
+        "ground_truth": "green",
+        "llava_answer": "Green"
+    },
+    {
+        "question_id": 156497018,
+        "image_id": 156497,
+        "type": "action",
+        "question": "What is the man doing?",
+        "ground_truth": "sitting",
+        "llava_answer": "Working"
+    },
+    {
+        "question_id": 193605002,
+        "image_id": 193605,
+        "type": "location",
+        "question": "Where are the bananas?",
+        "ground_truth": "table",
+        "llava_answer": "On table"
+    },
+    {
+        "question_id": 457631001,
+        "image_id": 457631,
+        "type": "action",
+        "question": "What is the woman doing?",
+        "ground_truth": "playing wii",
+        "llava_answer": "Playing wii"
+    },
+    {
+        "question_id": 386279001,
+        "image_id": 386279,
+        "type": "color",
+        "question": "What color is the bench?",
+        "ground_truth": "yellow",
+        "llava_answer": "Yellow"
+    },
+    {
+        "question_id": 87052007,
+        "image_id": 87052,
+        "type": "location",
+        "question": "Where is the pizza?",
+        "ground_truth": "oven",
+        "llava_answer": "Counter"
+    },
+    {
+        "question_id": 528136029,
+        "image_id": 528136,
+        "type": "action",
+        "question": "What is the woman doing?",
+        "ground_truth": "talking",
+        "llava_answer": "Talking"
+    },
+    {
+        "question_id": 198717020,
+        "image_id": 198717,
+        "type": "object",
+        "question": "What objects are piled next to the person?",
+        "ground_truth": "pillows",
+        "llava_answer": "Frisbees"
+    },
+    {
+        "question_id": 107430001,
+        "image_id": 107430,
+        "type": "action",
+        "question": "What is the man doing?",
+        "ground_truth": "surfing",
+        "llava_answer": "Surfing"
+    },
+    {
+        "question_id": 515785000,
+        "image_id": 515785,
+        "type": "action",
+        "question": "What is the man doing?",
+        "ground_truth": "playing frisbee",
+        "llava_answer": "Playing frisbee"
+    },
+    {
+        "question_id": 66046003,
+        "image_id": 66046,
+        "type": "object",
+        "question": "Is this object used to play a video game?",
+        "ground_truth": "yes",
+        "llava_answer": "Yes"
+    },
+    {
+        "question_id": 155192012,
+        "image_id": 155192,
+        "type": "action",
+        "question": "What is the person doing?",
+        "ground_truth": "skateboarding",
+        "llava_answer": "Skateboarding"
+    },
+    {
+        "question_id": 420914005,
+        "image_id": 420914,
+        "type": "color",
+        "question": "What color is the dog's leash?",
+        "ground_truth": "black",
+        "llava_answer": "White"
+    },
+    {
+        "question_id": 398548000,
+        "image_id": 398548,
+        "type": "location",
+        "question": "Where is the bear?",
+        "ground_truth": "woods",
+        "llava_answer": "In bushes"
+    },
+    {
+        "question_id": 5107006,
+        "image_id": 5107,
+        "type": "location",
+        "question": "Where is this picture being taken from?",
+        "ground_truth": "sidewalk",
+        "llava_answer": "Bus stop"
+    },
+    {
+        "question_id": 31601002,
+        "image_id": 31601,
+        "type": "color",
+        "question": "What color is the bridge?",
+        "ground_truth": "red",
+        "llava_answer": "Red"
+    },
+    {
+        "question_id": 25143003,
+        "image_id": 25143,
+        "type": "action",
+        "question": "What is the person doing in these photos?",
+        "ground_truth": "frisbee",
+        "llava_answer": "Playing frisbee"
+    },
+    {
+        "question_id": 406071003,
+        "image_id": 406071,
+        "type": "object",
+        "question": "What animal is pictured?",
+        "ground_truth": "elephant",
+        "llava_answer": "Elephant"
+    },
+    {
+        "question_id": 281102002,
+        "image_id": 281102,
+        "type": "action",
+        "question": "What are the people doing?",
+        "ground_truth": "paying for parking",
+        "llava_answer": "Parking meter"
+    },
+    {
+        "question_id": 460972002,
+        "image_id": 460972,
+        "type": "counting",
+        "question": "How many ducks are there?",
+        "ground_truth": "5",
+        "llava_answer": "6"
+    },
+    {
+        "question_id": 464534000,
+        "image_id": 464534,
+        "type": "counting",
+        "question": "How many towels can be seen?",
+        "ground_truth": "1",
+        "llava_answer": "1"
+    },
+    {
+        "question_id": 244099019,
+        "image_id": 244099,
+        "type": "object",
+        "question": "What kind of animal is this?",
+        "ground_truth": "horse",
+        "llava_answer": "Horse"
+    },
+    {
+        "question_id": 560119002,
+        "image_id": 560119,
+        "type": "counting",
+        "question": "How many stories tall is the building?",
+        "ground_truth": "6",
+        "llava_answer": "4"
+    },
+    {
+        "question_id": 451284006,
+        "image_id": 451284,
+        "type": "location",
+        "question": "Where is the mug?",
+        "ground_truth": "in front of laptop",
+        "llava_answer": "On laptop"
+    },
+    {
+        "question_id": 499588001,
+        "image_id": 499588,
+        "type": "color",
+        "question": "What color thread hangs down the right side?",
+        "ground_truth": "green",
+        "llava_answer": "Green"
+    },
+    {
+        "question_id": 272241000,
+        "image_id": 272241,
+        "type": "location",
+        "question": "Where is the cat sitting?",
+        "ground_truth": "motorcycle",
+        "llava_answer": "Motorcycle"
+    },
+    {
+        "question_id": 305799000,
+        "image_id": 305799,
+        "type": "action",
+        "question": "What is the man doing?",
+        "ground_truth": "skateboarding",
+        "llava_answer": "Skateboarding"
+    },
+    {
+        "question_id": 76292001,
+        "image_id": 76292,
+        "type": "location",
+        "question": "Where are the kites?",
+        "ground_truth": "sky",
+        "llava_answer": "Sky"
+    },
+    {
+        "question_id": 531602002,
+        "image_id": 531602,
+        "type": "color",
+        "question": "What color is his shirt?",
+        "ground_truth": "yellow",
+        "llava_answer": "Yellow"
+    },
+    {
+        "question_id": 97315002,
+        "image_id": 97315,
+        "type": "location",
+        "question": "Where is the spoon?",
+        "ground_truth": "in jar",
+        "llava_answer": "In jar"
+    },
+    {
+        "question_id": 475641000,
+        "image_id": 475641,
+        "type": "counting",
+        "question": "How many buildings in this picture have windows?",
+        "ground_truth": "1",
+        "llava_answer": "1"
+    },
+    {
+        "question_id": 570695009,
+        "image_id": 570695,
+        "type": "object",
+        "question": "What kind of animals are off in the distance?",
+        "ground_truth": "cows",
+        "llava_answer": "Deer"
+    },
+    {
+        "question_id": 470417000,
+        "image_id": 470417,
+        "type": "action",
+        "question": "What are the people doing in the water?",
+        "ground_truth": "surfing",
+        "llava_answer": "Surfing"
+    },
+    {
+        "question_id": 465836003,
+        "image_id": 465836,
+        "type": "action",
+        "question": "What are the people doing?",
+        "ground_truth": "skiing",
+        "llava_answer": "Skiing"
+    },
+    {
+        "question_id": 17966001,
+        "image_id": 17966,
+        "type": "object",
+        "question": "Is this animal in a zoo?",
+        "ground_truth": "yes",
+        "llava_answer": "Yes"
+    },
+    {
+        "question_id": 368049001,
+        "image_id": 368049,
+        "type": "action",
+        "question": "What is the person doing?",
+        "ground_truth": "snowboarding",
+        "llava_answer": "Snowboarding"
+    },
+    {
+        "question_id": 186938001,
+        "image_id": 186938,
+        "type": "location",
+        "question": "Where is the birds standing?",
+        "ground_truth": "beach",
+        "llava_answer": "Sand"
+    },
+    {
+        "question_id": 107427001,
+        "image_id": 107427,
+        "type": "color",
+        "question": "What color is the toilet?",
+        "ground_truth": "white",
+        "llava_answer": "White"
+    },
+    {
+        "question_id": 195842004,
+        "image_id": 195842,
+        "type": "object",
+        "question": "What number of people are holding game controllers?",
+        "ground_truth": "1",
+        "llava_answer": "1"
+    },
+    {
+        "question_id": 461092000,
+        "image_id": 461092,
+        "type": "color",
+        "question": "What color is the door?",
+        "ground_truth": "white",
+        "llava_answer": "White"
+    },
+    {
+        "question_id": 477924007,
+        "image_id": 477924,
+        "type": "counting",
+        "question": "How many people are in the background?",
+        "ground_truth": "0",
+        "llava_answer": "0"
+    },
+    {
+        "question_id": 105538003,
+        "image_id": 105538,
+        "type": "counting",
+        "question": "How many speakers are on the desk?",
+        "ground_truth": "2",
+        "llava_answer": "4"
+    },
+    {
+        "question_id": 427118002,
+        "image_id": 427118,
+        "type": "object",
+        "question": "What is on the ground?",
+        "ground_truth": "snow",
+        "llava_answer": "Snow"
+    },
+    {
+        "question_id": 563964004,
+        "image_id": 563964,
+        "type": "object",
+        "question": "What is the man holding in his hand?",
+        "ground_truth": "frisbee",
+        "llava_answer": "Frisbee"
+    },
+    {
+        "question_id": 173737006,
+        "image_id": 173737,
+        "type": "location",
+        "question": "Where are the stars on the plane?",
+        "ground_truth": "yes",
+        "llava_answer": "Nowhere"
+    },
+    {
+        "question_id": 103485000,
+        "image_id": 103485,
+        "type": "action",
+        "question": "What are the people doing?",
+        "ground_truth": "playing soccer",
+        "llava_answer": "Playing soccer"
+    },
+    {
+        "question_id": 229427061,
+        "image_id": 229427,
+        "type": "action",
+        "question": "What is the man doing?",
+        "ground_truth": "playing wii",
+        "llava_answer": "Playing wii"
+    },
+    {
+        "question_id": 273579001,
+        "image_id": 273579,
+        "type": "color",
+        "question": "What color earrings does the girl have?",
+        "ground_truth": "white",
+        "llava_answer": "Silver"
+    },
+    {
+        "question_id": 579859000,
+        "image_id": 579859,
+        "type": "counting",
+        "question": "How many people can be easily seen?",
+        "ground_truth": "2",
+        "llava_answer": "5"
+    },
+    {
+        "question_id": 1852002,
+        "image_id": 1852,
+        "type": "color",
+        "question": "What color is the string?",
+        "ground_truth": "white",
+        "llava_answer": "Red"
+    },
+    {
+        "question_id": 288673010,
+        "image_id": 288673,
+        "type": "counting",
+        "question": "How many people are in this picture?",
+        "ground_truth": "5",
+        "llava_answer": "5"
+    },
+    {
+        "question_id": 160089000,
+        "image_id": 160089,
+        "type": "counting",
+        "question": "How many people on the bench?",
+        "ground_truth": "2",
+        "llava_answer": "2"
+    },
+    {
+        "question_id": 541924004,
+        "image_id": 541924,
+        "type": "action",
+        "question": "What are the people doing hanging around?",
+        "ground_truth": "walking",
+        "llava_answer": "Walking"
+    },
+    {
+        "question_id": 375493016,
+        "image_id": 375493,
+        "type": "action",
+        "question": "What is the woman doing in the photo?",
+        "ground_truth": "posing",
+        "llava_answer": "Standing"
+    },
+    {
+        "question_id": 332607000,
+        "image_id": 332607,
+        "type": "counting",
+        "question": "How many people are shown?",
+        "ground_truth": "1",
+        "llava_answer": "1"
+    },
+    {
+        "question_id": 171622016,
+        "image_id": 171622,
+        "type": "action",
+        "question": "What is the person doing?",
+        "ground_truth": "snowboarding",
+        "llava_answer": "Snowboarding"
+    },
+    {
+        "question_id": 463588004,
+        "image_id": 463588,
+        "type": "object",
+        "question": "What are the animals standing around?",
+        "ground_truth": "grass",
+        "llava_answer": "Grass"
+    },
+    {
+        "question_id": 348522004,
+        "image_id": 348522,
+        "type": "location",
+        "question": "Where is the boys right elbow?",
+        "ground_truth": "on his knee",
+        "llava_answer": "On bench"
+    },
+    {
+        "question_id": 254931010,
+        "image_id": 254931,
+        "type": "counting",
+        "question": "How many clocks?",
+        "ground_truth": "1",
+        "llava_answer": "1"
+    },
+    {
+        "question_id": 522446001,
+        "image_id": 522446,
+        "type": "counting",
+        "question": "How many people are sitting at the bar?",
+        "ground_truth": "6",
+        "llava_answer": "4"
+    },
+    {
+        "question_id": 167152003,
+        "image_id": 167152,
+        "type": "object",
+        "question": "Is there plenty of grass for these animals to eat?",
+        "ground_truth": "yes",
+        "llava_answer": "No"
+    },
+    {
+        "question_id": 338384013,
+        "image_id": 338384,
+        "type": "location",
+        "question": "Where are the couple?",
+        "ground_truth": "living room",
+        "llava_answer": "Living room"
+    },
+    {
+        "question_id": 151657011,
+        "image_id": 151657,
+        "type": "location",
+        "question": "Where are they standing?",
+        "ground_truth": "hallway",
+        "llava_answer": "Hallway"
+    },
+    {
+        "question_id": 141002037,
+        "image_id": 141002,
+        "type": "color",
+        "question": "What color of shirt is this man wearing?",
+        "ground_truth": "black",
+        "llava_answer": "Black"
+    },
+    {
+        "question_id": 274599002,
+        "image_id": 274599,
+        "type": "counting",
+        "question": "How many farm animals?",
+        "ground_truth": "7",
+        "llava_answer": "6"
+    },
+    {
+        "question_id": 359843024,
+        "image_id": 359843,
+        "type": "location",
+        "question": "Where is the fire hydrant?",
+        "ground_truth": "grass",
+        "llava_answer": "Grass"
+    },
+    {
+        "question_id": 326627014,
+        "image_id": 326627,
+        "type": "object",
+        "question": "What is on the top of the building?",
+        "ground_truth": "rainbow",
+        "llava_answer": "Antenna"
+    },
+    {
+        "question_id": 367710002,
+        "image_id": 367710,
+        "type": "action",
+        "question": "What is the man doing?",
+        "ground_truth": "skateboarding",
+        "llava_answer": "Skateboarding"
+    },
+    {
+        "question_id": 472376002,
+        "image_id": 472376,
+        "type": "location",
+        "question": "Where are these people?",
+        "ground_truth": "airport",
+        "llava_answer": "Airport"
+    },
+    {
+        "question_id": 279984001,
+        "image_id": 279984,
+        "type": "color",
+        "question": "What color jeans is this woman wearing?",
+        "ground_truth": "blue",
+        "llava_answer": "Blue"
+    },
+    {
+        "question_id": 158497002,
+        "image_id": 158497,
+        "type": "counting",
+        "question": "How many dogs can we see the face?",
+        "ground_truth": "1",
+        "llava_answer": "2"
+    },
+    {
+        "question_id": 453926008,
+        "image_id": 453926,
+        "type": "color",
+        "question": "What color is the plate?",
+        "ground_truth": "red",
+        "llava_answer": "Red"
+    },
+    {
+        "question_id": 133778001,
+        "image_id": 133778,
+        "type": "object",
+        "question": "What is in the calf's ear?",
+        "ground_truth": "tag",
+        "llava_answer": "Tag"
+    },
+    {
+        "question_id": 439516000,
+        "image_id": 439516,
+        "type": "location",
+        "question": "Where are the women's sunglasses?",
+        "ground_truth": "head",
+        "llava_answer": "On her head"
+    },
+    {
+        "question_id": 131152002,
+        "image_id": 131152,
+        "type": "counting",
+        "question": "How many people are here?",
+        "ground_truth": "5",
+        "llava_answer": "4"
+    },
+    {
+        "question_id": 181466001,
+        "image_id": 181466,
+        "type": "color",
+        "question": "What color is the vase?",
+        "ground_truth": "white",
+        "llava_answer": "White"
+    },
+    {
+        "question_id": 575428000,
+        "image_id": 575428,
+        "type": "location",
+        "question": "Where is the man on the train?",
+        "ground_truth": "engine",
+        "llava_answer": "Engine"
+    },
+    {
+        "question_id": 47149001,
+        "image_id": 47149,
+        "type": "object",
+        "question": "What is inside the plate?",
+        "ground_truth": "soup",
+        "llava_answer": "Bowl"
+    },
+    {
+        "question_id": 551987000,
+        "image_id": 551987,
+        "type": "object",
+        "question": "What is the little boy holding in his right hand?",
+        "ground_truth": "carrot",
+        "llava_answer": "Carrot"
+    },
+    {
+        "question_id": 366529006,
+        "image_id": 366529,
+        "type": "color",
+        "question": "What color is the man's tie?",
+        "ground_truth": "red",
+        "llava_answer": "Red"
+    },
+    {
+        "question_id": 427117001,
+        "image_id": 427117,
+        "type": "color",
+        "question": "What color is the rug?",
+        "ground_truth": "gray",
+        "llava_answer": "Gray"
+    },
+    {
+        "question_id": 21879001,
+        "image_id": 21879,
+        "type": "counting",
+        "question": "How many people are surfing?",
+        "ground_truth": "3",
+        "llava_answer": "3"
+    },
+    {
+        "question_id": 291816002,
+        "image_id": 291816,
+        "type": "location",
+        "question": "Where is the laptop computer?",
+        "ground_truth": "desk",
+        "llava_answer": "Desk"
+    },
+    {
+        "question_id": 74096000,
+        "image_id": 74096,
+        "type": "counting",
+        "question": "How many traffic lights are pictured?",
+        "ground_truth": "1",
+        "llava_answer": "2"
+    },
+    {
+        "question_id": 237566007,
+        "image_id": 237566,
+        "type": "counting",
+        "question": "How many cows are in the field?",
+        "ground_truth": "2",
+        "llava_answer": "2"
+    },
+    {
+        "question_id": 525021008,
+        "image_id": 525021,
+        "type": "action",
+        "question": "What is the man doing?",
+        "ground_truth": "riding motorcycle",
+        "llava_answer": "Riding"
+    },
+    {
+        "question_id": 319865000,
+        "image_id": 319865,
+        "type": "color",
+        "question": "What color are the cat's eyes?",
+        "ground_truth": "yellow",
+        "llava_answer": "Yellow"
+    },
+    {
+        "question_id": 285235001,
+        "image_id": 285235,
+        "type": "object",
+        "question": "Are these animals real?",
+        "ground_truth": "yes",
+        "llava_answer": "Yes"
+    },
+    {
+        "question_id": 424933007,
+        "image_id": 424933,
+        "type": "color",
+        "question": "What color is the glove?",
+        "ground_truth": "brown",
+        "llava_answer": "Brown"
+    },
+    {
+        "question_id": 22646001,
+        "image_id": 22646,
+        "type": "action",
+        "question": "What is the man doing?",
+        "ground_truth": "standing",
+        "llava_answer": "Standing"
+    },
+    {
+        "question_id": 186821008,
+        "image_id": 186821,
+        "type": "counting",
+        "question": "How many buses are in the picture?",
+        "ground_truth": "1",
+        "llava_answer": "1"
+    },
+    {
+        "question_id": 151629002,
+        "image_id": 151629,
+        "type": "action",
+        "question": "What is the man doing?",
+        "ground_truth": "playing tennis",
+        "llava_answer": "Playing tennis"
+    },
+    {
+        "question_id": 530054002,
+        "image_id": 530054,
+        "type": "color",
+        "question": "What color is the backsplash?",
+        "ground_truth": "white",
+        "llava_answer": "White"
+    },
+    {
+        "question_id": 116083004,
+        "image_id": 116083,
+        "type": "action",
+        "question": "What are the people doing?",
+        "ground_truth": "walking",
+        "llava_answer": "Walking"
+    },
+    {
+        "question_id": 558012003,
+        "image_id": 558012,
+        "type": "counting",
+        "question": "How many computers are here?",
+        "ground_truth": "2",
+        "llava_answer": "2"
+    },
+    {
+        "question_id": 56701002,
+        "image_id": 56701,
+        "type": "location",
+        "question": "Where is the dog?",
+        "ground_truth": "floor",
+        "llava_answer": "Floor"
+    },
+    {
+        "question_id": 553162002,
+        "image_id": 553162,
+        "type": "color",
+        "question": "What color is the animal?",
+        "ground_truth": "brown",
+        "llava_answer": "Brown"
+    },
+    {
+        "question_id": 460243002,
+        "image_id": 460243,
+        "type": "counting",
+        "question": "How many people are shown in the image?",
+        "ground_truth": "3",
+        "llava_answer": "3"
+    },
+    {
+        "question_id": 11169002,
+        "image_id": 11169,
+        "type": "counting",
+        "question": "How many dogs?",
+        "ground_truth": "1",
+        "llava_answer": "0"
+    },
+    {
+        "question_id": 496268001,
+        "image_id": 496268,
+        "type": "color",
+        "question": "What color is the sign?",
+        "ground_truth": "red",
+        "llava_answer": "Red"
+    },
+    {
+        "question_id": 181852003,
+        "image_id": 181852,
+        "type": "location",
+        "question": "Where is the suitcase?",
+        "ground_truth": "outside",
+        "llava_answer": "Grass"
+    },
+    {
+        "question_id": 77351015,
+        "image_id": 77351,
+        "type": "location",
+        "question": "Where is the bus?",
+        "ground_truth": "parking lot",
+        "llava_answer": "Parking lot"
+    },
+    {
+        "question_id": 537355006,
+        "image_id": 537355,
+        "type": "color",
+        "question": "What color is the grass?",
+        "ground_truth": "green",
+        "llava_answer": "Green"
+    },
+    {
+        "question_id": 180764001,
+        "image_id": 180764,
+        "type": "color",
+        "question": "What color are the man's glasses?",
+        "ground_truth": "black",
+        "llava_answer": "Black"
+    },
+    {
+        "question_id": 2255010,
+        "image_id": 2255,
+        "type": "object",
+        "question": "Is this animal looking at the camera?",
+        "ground_truth": "no",
+        "llava_answer": "Yes"
+    },
+    {
+        "question_id": 553141002,
+        "image_id": 553141,
+        "type": "action",
+        "question": "What is he doing?",
+        "ground_truth": "skiing",
+        "llava_answer": "Skiing"
+    },
+    {
+        "question_id": 5965001,
+        "image_id": 5965,
+        "type": "counting",
+        "question": "How many pots are in front of the fence?",
+        "ground_truth": "3",
+        "llava_answer": "2"
+    },
+    {
+        "question_id": 245201000,
+        "image_id": 245201,
+        "type": "location",
+        "question": "Where is the dog?",
+        "ground_truth": "on boat",
+        "llava_answer": "Boat"
+    },
+    {
+        "question_id": 473002004,
+        "image_id": 473002,
+        "type": "color",
+        "question": "What color are the people wearing?",
+        "ground_truth": "black",
+        "llava_answer": "Black"
+    },
+    {
+        "question_id": 571059002,
+        "image_id": 571059,
+        "type": "counting",
+        "question": "How many people are surfing?",
+        "ground_truth": "2",
+        "llava_answer": "2"
+    },
+    {
+        "question_id": 409346001,
+        "image_id": 409346,
+        "type": "location",
+        "question": "Where are the food?",
+        "ground_truth": "table",
+        "llava_answer": "On table"
+    },
+    {
+        "question_id": 500330002,
+        "image_id": 500330,
+        "type": "color",
+        "question": "What color is the dishwasher?",
+        "ground_truth": "black",
+        "llava_answer": "Black"
+    },
+    {
+        "question_id": 507575015,
+        "image_id": 507575,
+        "type": "location",
+        "question": "Where are the laptops?",
+        "ground_truth": "desk",
+        "llava_answer": "On desk"
+    },
+    {
+        "question_id": 127510002,
+        "image_id": 127510,
+        "type": "action",
+        "question": "What is the man doing?",
+        "ground_truth": "catching ball",
+        "llava_answer": "Playing baseball"
+    },
+    {
+        "question_id": 490714002,
+        "image_id": 490714,
+        "type": "action",
+        "question": "What is the man doing?",
+        "ground_truth": "skateboarding",
+        "llava_answer": "Skateboarding"
+    },
+    {
+        "question_id": 101567002,
+        "image_id": 101567,
+        "type": "counting",
+        "question": "How many dogs are in the picture?",
+        "ground_truth": "1",
+        "llava_answer": "1"
+    },
+    {
+        "question_id": 435883001,
+        "image_id": 435883,
+        "type": "color",
+        "question": "What color is the banana?",
+        "ground_truth": "yellow",
+        "llava_answer": "Yellow"
+    },
+    {
+        "question_id": 282365008,
+        "image_id": 282365,
+        "type": "object",
+        "question": "Are both the animals adults?",
+        "ground_truth": "no",
+        "llava_answer": "No"
+    },
+    {
+        "question_id": 408008002,
+        "image_id": 408008,
+        "type": "location",
+        "question": "Where is the dog and Frisbee?",
+        "ground_truth": "grass",
+        "llava_answer": "Grass"
+    },
+    {
+        "question_id": 343803000,
+        "image_id": 343803,
+        "type": "action",
+        "question": "What is the person doing?",
+        "ground_truth": "playing frisbee",
+        "llava_answer": "Playing frisbee"
+    },
+    {
+        "question_id": 472678016,
+        "image_id": 472678,
+        "type": "color",
+        "question": "What color is the desk?",
+        "ground_truth": "gray",
+        "llava_answer": "Gray"
+    },
+    {
+        "question_id": 184401002,
+        "image_id": 184401,
+        "type": "location",
+        "question": "Where is the light on?",
+        "ground_truth": "hallway",
+        "llava_answer": "Hallway"
+    },
+    {
+        "question_id": 142592000,
+        "image_id": 142592,
+        "type": "color",
+        "question": "What color is the door?",
+        "ground_truth": "blue",
+        "llava_answer": "Blue"
+    },
+    {
+        "question_id": 543740002,
+        "image_id": 543740,
+        "type": "color",
+        "question": "What color underwear is the boy wearing?",
+        "ground_truth": "yellow",
+        "llava_answer": "Yellow"
+    },
+    {
+        "question_id": 343254001,
+        "image_id": 343254,
+        "type": "location",
+        "question": "Where is the green frog?",
+        "ground_truth": "on snail",
+        "llava_answer": "On table"
+    },
+    {
+        "question_id": 544825001,
+        "image_id": 544825,
+        "type": "location",
+        "question": "Where is the flag?",
+        "ground_truth": "on boat",
+        "llava_answer": "On boat"
+    },
+    {
+        "question_id": 486778004,
+        "image_id": 486778,
+        "type": "location",
+        "question": "Where was this photo taken?",
+        "ground_truth": "london",
+        "llava_answer": "London"
+    },
+    {
+        "question_id": 452721009,
+        "image_id": 452721,
+        "type": "action",
+        "question": "What are the people doing?",
+        "ground_truth": "horseback riding",
+        "llava_answer": "Riding horses"
+    },
+    {
+        "question_id": 180487000,
+        "image_id": 180487,
+        "type": "color",
+        "question": "What color is the table?",
+        "ground_truth": "white",
+        "llava_answer": "White"
+    },
+    {
+        "question_id": 516212006,
+        "image_id": 516212,
+        "type": "object",
+        "question": "What shape is the animal's tag?",
+        "ground_truth": "circle",
+        "llava_answer": "Round"
+    },
+    {
+        "question_id": 145728006,
+        "image_id": 145728,
+        "type": "location",
+        "question": "Where is the coffee from?",
+        "ground_truth": "starbucks",
+        "llava_answer": "Starbucks"
+    },
+    {
+        "question_id": 307993001,
+        "image_id": 307993,
+        "type": "action",
+        "question": "What is the man doing?",
+        "ground_truth": "reading",
+        "llava_answer": "Reading"
+    },
+    {
+        "question_id": 361022003,
+        "image_id": 361022,
+        "type": "object",
+        "question": "What is this man holding?",
+        "ground_truth": "dogs",
+        "llava_answer": "Dogs"
+    },
+    {
+        "question_id": 207676004,
+        "image_id": 207676,
+        "type": "object",
+        "question": "What is in the person's hand?",
+        "ground_truth": "wii remote",
+        "llava_answer": "Wii remote"
+    },
+    {
+        "question_id": 413950003,
+        "image_id": 413950,
+        "type": "counting",
+        "question": "How many strings on the kite?",
+        "ground_truth": "1",
+        "llava_answer": "1"
+    },
+    {
+        "question_id": 312720000,
+        "image_id": 312720,
+        "type": "action",
+        "question": "What is the man doing?",
+        "ground_truth": "skiing",
+        "llava_answer": "Skiing"
+    },
+    {
+        "question_id": 133244001,
+        "image_id": 133244,
+        "type": "color",
+        "question": "What color are his shoes?",
+        "ground_truth": "black",
+        "llava_answer": "Black"
+    },
+    {
+        "question_id": 369503002,
+        "image_id": 369503,
+        "type": "location",
+        "question": "Where are tiles?",
+        "ground_truth": "floor",
+        "llava_answer": "Floor"
+    },
+    {
+        "question_id": 449675018,
+        "image_id": 449675,
+        "type": "counting",
+        "question": "How many condiment cups are pictured?",
+        "ground_truth": "0",
+        "llava_answer": "1"
+    },
+    {
+        "question_id": 29151000,
+        "image_id": 29151,
+        "type": "action",
+        "question": "What is she doing?",
+        "ground_truth": "paddle boarding",
+        "llava_answer": "Paddle boarding"
+    },
+    {
+        "question_id": 14549003,
+        "image_id": 14549,
+        "type": "action",
+        "question": "What is the person doing?",
+        "ground_truth": "texting",
+        "llava_answer": "Texting"
+    },
+    {
+        "question_id": 161347000,
+        "image_id": 161347,
+        "type": "counting",
+        "question": "How many planes are there?",
+        "ground_truth": "1",
+        "llava_answer": "1"
+    },
+    {
+        "question_id": 440554002,
+        "image_id": 440554,
+        "type": "color",
+        "question": "What color of pants is the man wearing?",
+        "ground_truth": "white",
+        "llava_answer": "White"
+    },
+    {
+        "question_id": 69884005,
+        "image_id": 69884,
+        "type": "object",
+        "question": "What kind of animal is this?",
+        "ground_truth": "bear",
+        "llava_answer": "Dog"
+    },
+    {
+        "question_id": 490171000,
+        "image_id": 490171,
+        "type": "color",
+        "question": "What color is the trim of the surfboard?",
+        "ground_truth": "red",
+        "llava_answer": "Red"
+    },
+    {
+        "question_id": 428175000,
+        "image_id": 428175,
+        "type": "counting",
+        "question": "How many dogs are in the truck?",
+        "ground_truth": "0",
+        "llava_answer": "0"
+    },
+    {
+        "question_id": 42102003,
+        "image_id": 42102,
+        "type": "color",
+        "question": "What color skirt is the person wearing?",
+        "ground_truth": "gray",
+        "llava_answer": "Gray"
+    },
+    {
+        "question_id": 53542002,
+        "image_id": 53542,
+        "type": "location",
+        "question": "Where are the buildings?",
+        "ground_truth": "city",
+        "llava_answer": "Dock"
+    },
+    {
+        "question_id": 446983000,
+        "image_id": 446983,
+        "type": "color",
+        "question": "What color is his beanie?",
+        "ground_truth": "black",
+        "llava_answer": "Green"
+    },
+    {
+        "question_id": 419378007,
+        "image_id": 419378,
+        "type": "location",
+        "question": "Where is the truck?",
+        "ground_truth": "road",
+        "llava_answer": "Street"
+    },
+    {
+        "question_id": 23320003,
+        "image_id": 23320,
+        "type": "color",
+        "question": "What color is the knife handle?",
+        "ground_truth": "orange",
+        "llava_answer": "Orange"
+    },
+    {
+        "question_id": 203201016,
+        "image_id": 203201,
+        "type": "action",
+        "question": "What is the person doing?",
+        "ground_truth": "swinging bat",
+        "llava_answer": "Playing baseball"
+    },
+    {
+        "question_id": 105668011,
+        "image_id": 105668,
+        "type": "location",
+        "question": "Where is the woman?",
+        "ground_truth": "home",
+        "llava_answer": "Living room"
+    },
+    {
+        "question_id": 195267001,
+        "image_id": 195267,
+        "type": "action",
+        "question": "What is the man doing?",
+        "ground_truth": "riding motorcycle",
+        "llava_answer": "Riding"
+    },
+    {
+        "question_id": 412355002,
+        "image_id": 412355,
+        "type": "color",
+        "question": "What color is the bird?",
+        "ground_truth": "gray",
+        "llava_answer": "Brown"
+    },
+    {
+        "question_id": 442231002,
+        "image_id": 442231,
+        "type": "action",
+        "question": "What is the man doing with his mouth?",
+        "ground_truth": "eating",
+        "llava_answer": "Eating"
+    },
+    {
+        "question_id": 268745011,
+        "image_id": 268745,
+        "type": "color",
+        "question": "What colors are the train?",
+        "ground_truth": "blue",
+        "llava_answer": "Blue and white"
+    },
+    {
+        "question_id": 289960004,
+        "image_id": 289960,
+        "type": "location",
+        "question": "Where is the man?",
+        "ground_truth": "beach",
+        "llava_answer": "Beach"
+    },
+    {
+        "question_id": 400453003,
+        "image_id": 400453,
+        "type": "location",
+        "question": "Where is the phone?",
+        "ground_truth": "table",
+        "llava_answer": "On table"
+    },
+    {
+        "question_id": 266951001,
+        "image_id": 266951,
+        "type": "object",
+        "question": "What is on the hot dog?",
+        "ground_truth": "sauerkraut",
+        "llava_answer": "Sauerkraut"
+    },
+    {
+        "question_id": 185530009,
+        "image_id": 185530,
+        "type": "object",
+        "question": "Do the animals look alike?",
+        "ground_truth": "yes",
+        "llava_answer": "Yes"
+    },
+    {
+        "question_id": 306073002,
+        "image_id": 306073,
+        "type": "counting",
+        "question": "How many kids are in the image?",
+        "ground_truth": "3",
+        "llava_answer": "3"
+    },
+    {
+        "question_id": 26026003,
+        "image_id": 26026,
+        "type": "counting",
+        "question": "How many people are riding?",
+        "ground_truth": "5",
+        "llava_answer": "4"
+    },
+    {
+        "question_id": 546444008,
+        "image_id": 546444,
+        "type": "color",
+        "question": "What color is on the screen?",
+        "ground_truth": "white",
+        "llava_answer": "Blue"
+    },
+    {
+        "question_id": 270351001,
+        "image_id": 270351,
+        "type": "counting",
+        "question": "How many squares are in the window?",
+        "ground_truth": "6",
+        "llava_answer": "16"
+    },
+    {
+        "question_id": 327514002,
+        "image_id": 327514,
+        "type": "action",
+        "question": "What is the man doing?",
+        "ground_truth": "ironing and cooking",
+        "llava_answer": "Cooking"
+    },
+    {
+        "question_id": 401539000,
+        "image_id": 401539,
+        "type": "counting",
+        "question": "How many men do you see?",
+        "ground_truth": "2",
+        "llava_answer": "1"
+    },
+    {
+        "question_id": 335288002,
+        "image_id": 335288,
+        "type": "object",
+        "question": "What is the dog holding?",
+        "ground_truth": "bear",
+        "llava_answer": "Teddy bear"
+    },
+    {
+        "question_id": 473720003,
+        "image_id": 473720,
+        "type": "object",
+        "question": "What is on the table?",
+        "ground_truth": "pizza",
+        "llava_answer": "Pizza"
+    },
+    {
+        "question_id": 116370005,
+        "image_id": 116370,
+        "type": "object",
+        "question": "What is the animal?",
+        "ground_truth": "swan",
+        "llava_answer": "Swan"
+    },
+    {
+        "question_id": 262161000,
+        "image_id": 262161,
+        "type": "counting",
+        "question": "How many exhaust pipes are shown in this photo?",
+        "ground_truth": "1",
+        "llava_answer": "1"
+    },
+    {
+        "question_id": 455750004,
+        "image_id": 455750,
+        "type": "location",
+        "question": "Where is the dog?",
+        "ground_truth": "on bed",
+        "llava_answer": "Bed"
+    },
+    {
+        "question_id": 69328001,
+        "image_id": 69328,
+        "type": "color",
+        "question": "What color is the girl's shirt?",
+        "ground_truth": "pink",
+        "llava_answer": "Pink"
+    },
+    {
+        "question_id": 572571001,
+        "image_id": 572571,
+        "type": "color",
+        "question": "What color are the umpire's pants?",
+        "ground_truth": "gray",
+        "llava_answer": "Gray"
+    },
+    {
+        "question_id": 337488001,
+        "image_id": 337488,
+        "type": "action",
+        "question": "What is the person doing?",
+        "ground_truth": "skateboarding",
+        "llava_answer": "Skateboarding"
+    },
+    {
+        "question_id": 357758022,
+        "image_id": 357758,
+        "type": "action",
+        "question": "What is the man doing?",
+        "ground_truth": "sitting on motorcycle",
+        "llava_answer": "Sitting"
+    },
+    {
+        "question_id": 540806001,
+        "image_id": 540806,
+        "type": "color",
+        "question": "What color is the bridge?",
+        "ground_truth": "gray",
+        "llava_answer": "Brown"
+    },
+    {
+        "question_id": 126229004,
+        "image_id": 126229,
+        "type": "action",
+        "question": "What is the man doing?",
+        "ground_truth": "playing tennis",
+        "llava_answer": "Playing tennis"
+    },
+    {
+        "question_id": 453584000,
+        "image_id": 453584,
+        "type": "color",
+        "question": "What color is the bench?",
+        "ground_truth": "red",
+        "llava_answer": "Red"
+    },
+    {
+        "question_id": 544201001,
+        "image_id": 544201,
+        "type": "action",
+        "question": "What is the man doing with the tie?",
+        "ground_truth": "tying it",
+        "llava_answer": "Tying it"
+    },
+    {
+        "question_id": 528905005,
+        "image_id": 528905,
+        "type": "object",
+        "question": "What is in the player's hand?",
+        "ground_truth": "frisbee",
+        "llava_answer": "Frisbee"
+    },
+    {
+        "question_id": 241319001,
+        "image_id": 241319,
+        "type": "counting",
+        "question": "How many toothbrushes are there?",
+        "ground_truth": "2",
+        "llava_answer": "3"
+    },
+    {
+        "question_id": 426053002,
+        "image_id": 426053,
+        "type": "object",
+        "question": "What is on the sink?",
+        "ground_truth": "soap",
+        "llava_answer": "Soap"
+    },
+    {
+        "question_id": 146813020,
+        "image_id": 146813,
+        "type": "object",
+        "question": "What is on the bed?",
+        "ground_truth": "pillows",
+        "llava_answer": "Pillow"
+    },
+    {
+        "question_id": 453009001,
+        "image_id": 453009,
+        "type": "object",
+        "question": "What is on the duck?",
+        "ground_truth": "bear",
+        "llava_answer": "Hat"
+    },
+    {
+        "question_id": 186899004,
+        "image_id": 186899,
+        "type": "color",
+        "question": "What color are his shorts?",
+        "ground_truth": "yellow",
+        "llava_answer": "Yellow"
+    },
+    {
+        "question_id": 388812000,
+        "image_id": 388812,
+        "type": "object",
+        "question": "What type of animal is this?",
+        "ground_truth": "giraffe",
+        "llava_answer": "Giraffe"
+    },
+    {
+        "question_id": 1342012,
+        "image_id": 1342,
+        "type": "object",
+        "question": "What is in the picture?",
+        "ground_truth": "book",
+        "llava_answer": "Book"
+    },
+    {
+        "question_id": 78871001,
+        "image_id": 78871,
+        "type": "action",
+        "question": "What is the woman doing?",
+        "ground_truth": "talking on phone",
+        "llava_answer": "Talking on phone"
+    },
+    {
+        "question_id": 229158002,
+        "image_id": 229158,
+        "type": "object",
+        "question": "What animals are featured in this photo?",
+        "ground_truth": "horses",
+        "llava_answer": "Horse"
+    },
+    {
+        "question_id": 530765005,
+        "image_id": 530765,
+        "type": "object",
+        "question": "What is on the top of the animals' heads?",
+        "ground_truth": "nothing",
+        "llava_answer": "Nothing"
+    },
+    {
+        "question_id": 342273022,
+        "image_id": 342273,
+        "type": "action",
+        "question": "What is the man doing?",
+        "ground_truth": "smiling",
+        "llava_answer": "Taking picture"
+    },
+    {
+        "question_id": 28702002,
+        "image_id": 28702,
+        "type": "action",
+        "question": "What is the man doing to the tie?",
+        "ground_truth": "nothing",
+        "llava_answer": "Nothing"
+    },
+    {
+        "question_id": 365177000,
+        "image_id": 365177,
+        "type": "counting",
+        "question": "How many wheels of the bus are showing?",
+        "ground_truth": "3",
+        "llava_answer": "2"
+    },
+    {
+        "question_id": 61101003,
+        "image_id": 61101,
+        "type": "counting",
+        "question": "How many keyboards are on the desk?",
+        "ground_truth": "1",
+        "llava_answer": "2"
+    },
+    {
+        "question_id": 328110006,
+        "image_id": 328110,
+        "type": "action",
+        "question": "What is the person doing?",
+        "ground_truth": "holding baby",
+        "llava_answer": "Sitting"
+    },
+    {
+        "question_id": 56400009,
+        "image_id": 56400,
+        "type": "action",
+        "question": "What is the man doing?",
+        "ground_truth": "holding banana",
+        "llava_answer": "Holding banana"
+    },
+    {
+        "question_id": 425722004,
+        "image_id": 425722,
+        "type": "location",
+        "question": "Where was this taken?",
+        "ground_truth": "outside",
+        "llava_answer": "Field"
+    },
+    {
+        "question_id": 489899010,
+        "image_id": 489899,
+        "type": "location",
+        "question": "Where is the baby elephant?",
+        "ground_truth": "left",
+        "llava_answer": "On ground"
+    },
+    {
+        "question_id": 115521012,
+        "image_id": 115521,
+        "type": "counting",
+        "question": "How many people are watching?",
+        "ground_truth": "2",
+        "llava_answer": "1"
+    },
+    {
+        "question_id": 253177003,
+        "image_id": 253177,
+        "type": "location",
+        "question": "Where is the picture taken of the clock?",
+        "ground_truth": "wall",
+        "llava_answer": "Wall"
+    },
+    {
+        "question_id": 514984011,
+        "image_id": 514984,
+        "type": "counting",
+        "question": "How many straws are there?",
+        "ground_truth": "1",
+        "llava_answer": "1"
+    },
+    {
+        "question_id": 516318009,
+        "image_id": 516318,
+        "type": "action",
+        "question": "What are the people doing?",
+        "ground_truth": "surfing",
+        "llava_answer": "Surfing"
+    },
+    {
+        "question_id": 552902000,
+        "image_id": 552902,
+        "type": "counting",
+        "question": "How many zebras?",
+        "ground_truth": "1",
+        "llava_answer": "1"
+    },
+    {
+        "question_id": 143010016,
+        "image_id": 143010,
+        "type": "location",
+        "question": "Where is the vase?",
+        "ground_truth": "table",
+        "llava_answer": "Table"
+    },
+    {
+        "question_id": 502220000,
+        "image_id": 502220,
+        "type": "counting",
+        "question": "How many kites are there?",
+        "ground_truth": "1",
+        "llava_answer": "1"
+    },
+    {
+        "question_id": 403736003,
+        "image_id": 403736,
+        "type": "color",
+        "question": "What color are the kids skis?",
+        "ground_truth": "red",
+        "llava_answer": "Red"
+    },
+    {
+        "question_id": 337843000,
+        "image_id": 337843,
+        "type": "action",
+        "question": "What is the man doing?",
+        "ground_truth": "skateboarding",
+        "llava_answer": "Skateboarding"
+    },
+    {
+        "question_id": 496554004,
+        "image_id": 496554,
+        "type": "location",
+        "question": "Where was this picture taken?",
+        "ground_truth": "africa",
+        "llava_answer": "Africa"
+    },
+    {
+        "question_id": 121570007,
+        "image_id": 121570,
+        "type": "action",
+        "question": "What are the people doing?",
+        "ground_truth": "paddle boarding",
+        "llava_answer": "Surfing"
+    },
+    {
+        "question_id": 21764002,
+        "image_id": 21764,
+        "type": "action",
+        "question": "What is the man doing?",
+        "ground_truth": "skateboarding",
+        "llava_answer": "Skateboarding"
+    },
+    {
+        "question_id": 353148008,
+        "image_id": 353148,
+        "type": "object",
+        "question": "What is on the ground?",
+        "ground_truth": "motorcycles",
+        "llava_answer": "Motorcycle"
+    },
+    {
+        "question_id": 2529001,
+        "image_id": 2529,
+        "type": "counting",
+        "question": "How many cars are shown?",
+        "ground_truth": "2",
+        "llava_answer": "1"
+    },
+    {
+        "question_id": 471566001,
+        "image_id": 471566,
+        "type": "location",
+        "question": "Where is the horse?",
+        "ground_truth": "behind fence",
+        "llava_answer": "Field"
+    },
+    {
+        "question_id": 434247004,
+        "image_id": 434247,
+        "type": "counting",
+        "question": "How many horses are on the beach?",
+        "ground_truth": "6",
+        "llava_answer": "6"
+    },
+    {
+        "question_id": 515403000,
+        "image_id": 515403,
+        "type": "action",
+        "question": "What is he doing?",
+        "ground_truth": "riding horse",
+        "llava_answer": "Riding horse"
+    },
+    {
+        "question_id": 340398002,
+        "image_id": 340398,
+        "type": "object",
+        "question": "What is on the ground?",
+        "ground_truth": "mountains",
+        "llava_answer": "Trees"
+    },
+    {
+        "question_id": 40926002,
+        "image_id": 40926,
+        "type": "object",
+        "question": "What animal is this?",
+        "ground_truth": "giraffe",
+        "llava_answer": "Giraffe"
+    },
+    {
+        "question_id": 171970003,
+        "image_id": 171970,
+        "type": "counting",
+        "question": "How many people in the car?",
+        "ground_truth": "2",
+        "llava_answer": "2"
+    },
+    {
+        "question_id": 253749003,
+        "image_id": 253749,
+        "type": "color",
+        "question": "What color are the bricks on the top of wall?",
+        "ground_truth": "red",
+        "llava_answer": "Red"
+    },
+    {
+        "question_id": 412975004,
+        "image_id": 412975,
+        "type": "action",
+        "question": "What is the woman doing?",
+        "ground_truth": "walking",
+        "llava_answer": "Walking"
+    },
+    {
+        "question_id": 206147001,
+        "image_id": 206147,
+        "type": "object",
+        "question": "What is on the board?",
+        "ground_truth": "ingredients",
+        "llava_answer": "Food"
+    },
+    {
+        "question_id": 341681002,
+        "image_id": 341681,
+        "type": "action",
+        "question": "What is the man doing?",
+        "ground_truth": "playing tennis",
+        "llava_answer": "Playing tennis"
+    },
+    {
+        "question_id": 237864001,
+        "image_id": 237864,
+        "type": "object",
+        "question": "Are these animals standing still?",
+        "ground_truth": "no",
+        "llava_answer": "No"
+    },
+    {
+        "question_id": 39760004,
+        "image_id": 39760,
+        "type": "counting",
+        "question": "How many people are parasailing?",
+        "ground_truth": "1",
+        "llava_answer": "1"
+    },
+    {
+        "question_id": 151657004,
+        "image_id": 151657,
+        "type": "object",
+        "question": "What is on the man's body?",
+        "ground_truth": "suit",
+        "llava_answer": "Tie"
+    },
+    {
+        "question_id": 556545001,
+        "image_id": 556545,
+        "type": "color",
+        "question": "What color is the floor?",
+        "ground_truth": "red",
+        "llava_answer": "Red"
+    },
+    {
+        "question_id": 73521001,
+        "image_id": 73521,
+        "type": "counting",
+        "question": "How many different colored chair are in the photo?",
+        "ground_truth": "1",
+        "llava_answer": "1"
+    },
+    {
+        "question_id": 66412012,
+        "image_id": 66412,
+        "type": "action",
+        "question": "What is the man doing?",
+        "ground_truth": "posing",
+        "llava_answer": "Posing"
+    },
+    {
+        "question_id": 491131000,
+        "image_id": 491131,
+        "type": "location",
+        "question": "Where is this bench?",
+        "ground_truth": "sidewalk",
+        "llava_answer": "Sidewalk"
+    },
+    {
+        "question_id": 322586002,
+        "image_id": 322586,
+        "type": "location",
+        "question": "Where is the phone?",
+        "ground_truth": "on baby",
+        "llava_answer": "In baby's hand"
+    },
+    {
+        "question_id": 164497002,
+        "image_id": 164497,
+        "type": "object",
+        "question": "Are any of the animals laying down?",
+        "ground_truth": "yes",
+        "llava_answer": "Yes"
+    },
+    {
+        "question_id": 355905006,
+        "image_id": 355905,
+        "type": "location",
+        "question": "Where are the dogs going?",
+        "ground_truth": "running",
+        "llava_answer": "Beach"
+    },
+    {
+        "question_id": 466085001,
+        "image_id": 466085,
+        "type": "object",
+        "question": "What is on the wall in the upper left corner?",
+        "ground_truth": "mirror",
+        "llava_answer": "Pipe"
+    },
+    {
+        "question_id": 100087007,
+        "image_id": 100087,
+        "type": "color",
+        "question": "What color is on in the traffic lights?",
+        "ground_truth": "green",
+        "llava_answer": "Green"
+    },
+    {
+        "question_id": 393857008,
+        "image_id": 393857,
+        "type": "location",
+        "question": "Where is the dog laying?",
+        "ground_truth": "couch",
+        "llava_answer": "Couch"
+    },
+    {
+        "question_id": 184978022,
+        "image_id": 184978,
+        "type": "color",
+        "question": "What color pants is the person wearing?",
+        "ground_truth": "red",
+        "llava_answer": "Rainbow"
+    },
+    {
+        "question_id": 580698000,
+        "image_id": 580698,
+        "type": "color",
+        "question": "What color is the bear?",
+        "ground_truth": "brown",
+        "llava_answer": "Brown"
+    },
+    {
+        "question_id": 182362000,
+        "image_id": 182362,
+        "type": "object",
+        "question": "What is on his shirt?",
+        "ground_truth": "pig",
+        "llava_answer": "Dog"
+    },
+    {
+        "question_id": 560675002,
+        "image_id": 560675,
+        "type": "color",
+        "question": "What color is the sky?",
+        "ground_truth": "gray",
+        "llava_answer": "Gray"
+    },
+    {
+        "question_id": 542509014,
+        "image_id": 542509,
+        "type": "location",
+        "question": "Where is the phone cord?",
+        "ground_truth": "on desk",
+        "llava_answer": "On desk"
+    },
+    {
+        "question_id": 480021000,
+        "image_id": 480021,
+        "type": "counting",
+        "question": "How many gas pumps are there?",
+        "ground_truth": "2",
+        "llava_answer": "1"
+    },
+    {
+        "question_id": 428248001,
+        "image_id": 428248,
+        "type": "action",
+        "question": "What is the man doing?",
+        "ground_truth": "skateboarding",
+        "llava_answer": "Skateboarding"
+    },
+    {
+        "question_id": 379022001,
+        "image_id": 379022,
+        "type": "object",
+        "question": "What is the blue object?",
+        "ground_truth": "boat",
+        "llava_answer": "Boat"
+    },
+    {
+        "question_id": 90592000,
+        "image_id": 90592,
+        "type": "color",
+        "question": "What color is the man's vest?",
+        "ground_truth": "brown",
+        "llava_answer": "Brown"
+    },
+    {
+        "question_id": 40886002,
+        "image_id": 40886,
+        "type": "color",
+        "question": "What color is his hat?",
+        "ground_truth": "black",
+        "llava_answer": "Black"
+    },
+    {
+        "question_id": 403639002,
+        "image_id": 403639,
+        "type": "object",
+        "question": "What kind of animal is shown?",
+        "ground_truth": "cat",
+        "llava_answer": "Cat"
+    },
+    {
+        "question_id": 365724001,
+        "image_id": 365724,
+        "type": "counting",
+        "question": "How many empty bleachers?",
+        "ground_truth": "6",
+        "llava_answer": "1"
+    },
+    {
+        "question_id": 473850001,
+        "image_id": 473850,
+        "type": "action",
+        "question": "What is the person doing in the photo?",
+        "ground_truth": "sleeping",
+        "llava_answer": "Sleeping"
+    },
+    {
+        "question_id": 286981005,
+        "image_id": 286981,
+        "type": "object",
+        "question": "What is this woman holding?",
+        "ground_truth": "pizza",
+        "llava_answer": "Pizza"
+    },
+    {
+        "question_id": 272008001,
+        "image_id": 272008,
+        "type": "object",
+        "question": "Is the animal hurt?",
+        "ground_truth": "yes",
+        "llava_answer": "No"
+    },
+    {
+        "question_id": 507633000,
+        "image_id": 507633,
+        "type": "action",
+        "question": "What is the man doing?",
+        "ground_truth": "skiing",
+        "llava_answer": "Skiing"
+    },
+    {
+        "question_id": 109537003,
+        "image_id": 109537,
+        "type": "color",
+        "question": "What color is the mans suite?",
+        "ground_truth": "blue",
+        "llava_answer": "Blue"
+    },
+    {
+        "question_id": 6012000,
+        "image_id": 6012,
+        "type": "counting",
+        "question": "How many fruits are seen?",
+        "ground_truth": "7",
+        "llava_answer": "3"
+    },
+    {
+        "question_id": 488573022,
+        "image_id": 488573,
+        "type": "object",
+        "question": "What is on the wall on the left?",
+        "ground_truth": "sign",
+        "llava_answer": "Sign"
+    },
+    {
+        "question_id": 175310029,
+        "image_id": 175310,
+        "type": "counting",
+        "question": "How many different tiles are there?",
+        "ground_truth": "3",
+        "llava_answer": "2"
+    },
+    {
+        "question_id": 47191000,
+        "image_id": 47191,
+        "type": "action",
+        "question": "What is the man doing?",
+        "ground_truth": "walking",
+        "llava_answer": "Walking"
+    },
+    {
+        "question_id": 302302001,
+        "image_id": 302302,
+        "type": "object",
+        "question": "What animals are in the background?",
+        "ground_truth": "bird",
+        "llava_answer": "Birds"
+    },
+    {
+        "question_id": 170517004,
+        "image_id": 170517,
+        "type": "object",
+        "question": "What is this animal?",
+        "ground_truth": "dog",
+        "llava_answer": "Dog"
+    },
+    {
+        "question_id": 430469004,
+        "image_id": 430469,
+        "type": "object",
+        "question": "What is in the bowl?",
+        "ground_truth": "food",
+        "llava_answer": "Soup"
+    },
+    {
+        "question_id": 344094031,
+        "image_id": 344094,
+        "type": "counting",
+        "question": "How many flowers are there?",
+        "ground_truth": "2",
+        "llava_answer": "2"
+    },
+    {
+        "question_id": 398507001,
+        "image_id": 398507,
+        "type": "counting",
+        "question": "How many wheels does the vehicle have on the left side?",
+        "ground_truth": "2",
+        "llava_answer": "4"
+    },
+    {
+        "question_id": 544825002,
+        "image_id": 544825,
+        "type": "color",
+        "question": "What color is the small vessel?",
+        "ground_truth": "red",
+        "llava_answer": "Orange"
+    },
+    {
+        "question_id": 517687000,
+        "image_id": 517687,
+        "type": "counting",
+        "question": "How many Nokia brand phones are available?",
+        "ground_truth": "2",
+        "llava_answer": "2"
+    },
+    {
+        "question_id": 106096001,
+        "image_id": 106096,
+        "type": "action",
+        "question": "What is the man doing?",
+        "ground_truth": "dressing",
+        "llava_answer": "Fixing pants"
+    },
+    {
+        "question_id": 404781006,
+        "image_id": 404781,
+        "type": "counting",
+        "question": "How many windows have curtains?",
+        "ground_truth": "7",
+        "llava_answer": "1"
+    },
+    {
+        "question_id": 100344003,
+        "image_id": 100344,
+        "type": "color",
+        "question": "What color is the grass?",
+        "ground_truth": "green",
+        "llava_answer": "Green"
+    },
+    {
+        "question_id": 539678002,
+        "image_id": 539678,
+        "type": "object",
+        "question": "What kind of animal is this?",
+        "ground_truth": "bear",
+        "llava_answer": "Bear"
+    },
+    {
+        "question_id": 527193004,
+        "image_id": 527193,
+        "type": "object",
+        "question": "What are these animals?",
+        "ground_truth": "elephants",
+        "llava_answer": "Elephants"
+    },
+    {
+        "question_id": 86884001,
+        "image_id": 86884,
+        "type": "color",
+        "question": "What color is the plate?",
+        "ground_truth": "white",
+        "llava_answer": "White"
+    },
+    {
+        "question_id": 100001001,
+        "image_id": 100001,
+        "type": "object",
+        "question": "What is in the air?",
+        "ground_truth": "kite",
+        "llava_answer": "Kite"
+    },
+    {
+        "question_id": 161231013,
+        "image_id": 161231,
+        "type": "color",
+        "question": "What color is the woman's hat?",
+        "ground_truth": "pink",
+        "llava_answer": "Pink"
+    },
+    {
+        "question_id": 299089000,
+        "image_id": 299089,
+        "type": "counting",
+        "question": "How many zebra are in the picture?",
+        "ground_truth": "8",
+        "llava_answer": "6"
+    },
+    {
+        "question_id": 501039001,
+        "image_id": 501039,
+        "type": "location",
+        "question": "Where are the bears in the picture?",
+        "ground_truth": "water",
+        "llava_answer": "In water"
+    },
+    {
+        "question_id": 100001000,
+        "image_id": 100001,
+        "type": "location",
+        "question": "Where was this picture taken?",
+        "ground_truth": "beach",
+        "llava_answer": "Beach"
+    },
+    {
+        "question_id": 465404000,
+        "image_id": 465404,
+        "type": "location",
+        "question": "Where is the teacher standing?",
+        "ground_truth": "in back",
+        "llava_answer": "Behind desk"
+    },
+    {
+        "question_id": 81812000,
+        "image_id": 81812,
+        "type": "action",
+        "question": "What are the people doing?",
+        "ground_truth": "eating",
+        "llava_answer": "Eating"
+    },
+    {
+        "question_id": 74280019,
+        "image_id": 74280,
+        "type": "counting",
+        "question": "How many people are on the boat?",
+        "ground_truth": "6",
+        "llava_answer": "4"
+    },
+    {
+        "question_id": 84643002,
+        "image_id": 84643,
+        "type": "counting",
+        "question": "How many ears can you see?",
+        "ground_truth": "1",
+        "llava_answer": "2"
+    },
+    {
+        "question_id": 395124007,
+        "image_id": 395124,
+        "type": "object",
+        "question": "What is on the shower curtain?",
+        "ground_truth": "water",
+        "llava_answer": "Flowers"
+    },
+    {
+        "question_id": 43673001,
+        "image_id": 43673,
+        "type": "object",
+        "question": "What animal is visible?",
+        "ground_truth": "bear",
+        "llava_answer": "Bear"
+    },
+    {
+        "question_id": 331856015,
+        "image_id": 331856,
+        "type": "action",
+        "question": "What is the man doing with a tennis racquet?",
+        "ground_truth": "holding it",
+        "llava_answer": "Playing tennis"
+    },
+    {
+        "question_id": 262189001,
+        "image_id": 262189,
+        "type": "color",
+        "question": "What color is the Salisbury Rd. sign?",
+        "ground_truth": "white",
+        "llava_answer": "Yellow"
+    },
+    {
+        "question_id": 73239007,
+        "image_id": 73239,
+        "type": "location",
+        "question": "Where are the laptops?",
+        "ground_truth": "on table",
+        "llava_answer": "On tables"
+    },
+    {
+        "question_id": 531020002,
+        "image_id": 531020,
+        "type": "action",
+        "question": "What are the people doing?",
+        "ground_truth": "skiing",
+        "llava_answer": "Skiing"
+    },
+    {
+        "question_id": 522315007,
+        "image_id": 522315,
+        "type": "object",
+        "question": "Is this animal in the wilderness?",
+        "ground_truth": "yes",
+        "llava_answer": "Yes"
+    },
+    {
+        "question_id": 264420000,
+        "image_id": 264420,
+        "type": "color",
+        "question": "What color is the animal?",
+        "ground_truth": "gray",
+        "llava_answer": "Gray"
+    },
+    {
+        "question_id": 154584006,
+        "image_id": 154584,
+        "type": "color",
+        "question": "What color is the rocks?",
+        "ground_truth": "gray",
+        "llava_answer": "Gray"
+    },
+    {
+        "question_id": 491408004,
+        "image_id": 491408,
+        "type": "counting",
+        "question": "How many pictures are hanging on the wall?",
+        "ground_truth": "2",
+        "llava_answer": "3"
+    },
+    {
+        "question_id": 224053003,
+        "image_id": 224053,
+        "type": "color",
+        "question": "What color is the street sign?",
+        "ground_truth": "yellow",
+        "llava_answer": "Yellow"
+    },
+    {
+        "question_id": 216115008,
+        "image_id": 216115,
+        "type": "counting",
+        "question": "How many planes are shown?",
+        "ground_truth": "1",
+        "llava_answer": "1"
+    },
+    {
+        "question_id": 542959002,
+        "image_id": 542959,
+        "type": "counting",
+        "question": "How many beds are shown?",
+        "ground_truth": "4",
+        "llava_answer": "1"
+    },
+    {
+        "question_id": 60596018,
+        "image_id": 60596,
+        "type": "counting",
+        "question": "How many people are on the bed?",
+        "ground_truth": "1",
+        "llava_answer": "1"
+    },
+    {
+        "question_id": 113720000,
+        "image_id": 113720,
+        "type": "color",
+        "question": "What color is the man's shirt?",
+        "ground_truth": "blue",
+        "llava_answer": "Blue"
+    },
+    {
+        "question_id": 167337001,
+        "image_id": 167337,
+        "type": "location",
+        "question": "Where are the players playing?",
+        "ground_truth": "baseball",
+        "llava_answer": "Baseball field"
+    },
+    {
+        "question_id": 332625002,
+        "image_id": 332625,
+        "type": "color",
+        "question": "What color is this man's hair?",
+        "ground_truth": "white",
+        "llava_answer": "Gray"
+    },
+    {
+        "question_id": 227265002,
+        "image_id": 227265,
+        "type": "color",
+        "question": "What color is the snow?",
+        "ground_truth": "white",
+        "llava_answer": "White"
+    },
+    {
+        "question_id": 27570003,
+        "image_id": 27570,
+        "type": "action",
+        "question": "What is the woman doing?",
+        "ground_truth": "drying hair",
+        "llava_answer": "Drying hair"
+    },
+    {
+        "question_id": 246532000,
+        "image_id": 246532,
+        "type": "action",
+        "question": "What is the person doing?",
+        "ground_truth": "snowboarding",
+        "llava_answer": "Snowboarding"
+    },
+    {
+        "question_id": 137954030,
+        "image_id": 137954,
+        "type": "action",
+        "question": "What is the man doing?",
+        "ground_truth": "playing wii",
+        "llava_answer": "Playing wii"
+    },
+    {
+        "question_id": 577065007,
+        "image_id": 577065,
+        "type": "location",
+        "question": "Where are the zebras?",
+        "ground_truth": "in zoo",
+        "llava_answer": "Field"
+    },
+    {
+        "question_id": 444324009,
+        "image_id": 444324,
+        "type": "action",
+        "question": "What is the man doing?",
+        "ground_truth": "standing",
+        "llava_answer": "Smoking"
+    },
+    {
+        "question_id": 215259005,
+        "image_id": 215259,
+        "type": "color",
+        "question": "What color is the wall?",
+        "ground_truth": "yellow",
+        "llava_answer": "Yellow"
+    },
+    {
+        "question_id": 183379001,
+        "image_id": 183379,
+        "type": "counting",
+        "question": "How many planes?",
+        "ground_truth": "3",
+        "llava_answer": "3"
+    },
+    {
+        "question_id": 55395005,
+        "image_id": 55395,
+        "type": "object",
+        "question": "Which hand is holding the fon?",
+        "ground_truth": "right",
+        "llava_answer": "Left"
+    },
+    {
+        "question_id": 268371005,
+        "image_id": 268371,
+        "type": "counting",
+        "question": "How many planes are there?",
+        "ground_truth": "6",
+        "llava_answer": "6"
+    },
+    {
+        "question_id": 59171002,
+        "image_id": 59171,
+        "type": "color",
+        "question": "What color is the sky?",
+        "ground_truth": "blue",
+        "llava_answer": "Blue"
+    },
+    {
+        "question_id": 480400001,
+        "image_id": 480400,
+        "type": "counting",
+        "question": "How many comps are here?",
+        "ground_truth": "1",
+        "llava_answer": "1"
+    },
+    {
+        "question_id": 104982013,
+        "image_id": 104982,
+        "type": "action",
+        "question": "What is the person doing with the phone?",
+        "ground_truth": "checking time",
+        "llava_answer": "Texting"
+    },
+    {
+        "question_id": 73045003,
+        "image_id": 73045,
+        "type": "counting",
+        "question": "How many price cards are in this shot?",
+        "ground_truth": "6",
+        "llava_answer": "5"
+    },
+    {
+        "question_id": 391825002,
+        "image_id": 391825,
+        "type": "object",
+        "question": "Are these sheep happy animals?",
+        "ground_truth": "yes",
+        "llava_answer": "Yes"
+    },
+    {
+        "question_id": 278175000,
+        "image_id": 278175,
+        "type": "color",
+        "question": "What color is the bear?",
+        "ground_truth": "brown",
+        "llava_answer": "Brown"
+    },
+    {
+        "question_id": 87141002,
+        "image_id": 87141,
+        "type": "color",
+        "question": "What color is the bear?",
+        "ground_truth": "white",
+        "llava_answer": "White"
+    },
+    {
+        "question_id": 63650003,
+        "image_id": 63650,
+        "type": "counting",
+        "question": "How many faded lines are on the crosswalk to the right?",
+        "ground_truth": "2",
+        "llava_answer": "10"
+    },
+    {
+        "question_id": 504635004,
+        "image_id": 504635,
+        "type": "counting",
+        "question": "How many zebras we can see?",
+        "ground_truth": "3",
+        "llava_answer": "5"
+    },
+    {
+        "question_id": 177407001,
+        "image_id": 177407,
+        "type": "action",
+        "question": "What is the man doing?",
+        "ground_truth": "paddle boarding",
+        "llava_answer": "Paddle boarding"
+    },
+    {
+        "question_id": 146363002,
+        "image_id": 146363,
+        "type": "counting",
+        "question": "How many lounge chairs are on the beach?",
+        "ground_truth": "2",
+        "llava_answer": "2"
+    },
+    {
+        "question_id": 209480001,
+        "image_id": 209480,
+        "type": "color",
+        "question": "What color is the plate?",
+        "ground_truth": "blue",
+        "llava_answer": "Blue"
+    },
+    {
+        "question_id": 299039003,
+        "image_id": 299039,
+        "type": "object",
+        "question": "What is the blurred object behind the plate?",
+        "ground_truth": "flowers",
+        "llava_answer": "Chair"
+    },
+    {
+        "question_id": 34757002,
+        "image_id": 34757,
+        "type": "location",
+        "question": "Where is the meat on the table?",
+        "ground_truth": "bowl",
+        "llava_answer": "On plate"
+    },
+    {
+        "question_id": 71573003,
+        "image_id": 71573,
+        "type": "location",
+        "question": "Where is there a row of bushes with flowers?",
+        "ground_truth": "background",
+        "llava_answer": "Park"
+    },
+    {
+        "question_id": 478055000,
+        "image_id": 478055,
+        "type": "object",
+        "question": "What is on the top of the mountains?",
+        "ground_truth": "snow",
+        "llava_answer": "Snow"
+    },
+    {
+        "question_id": 196085006,
+        "image_id": 196085,
+        "type": "counting",
+        "question": "How many plates are there?",
+        "ground_truth": "3",
+        "llava_answer": "4"
+    },
+    {
+        "question_id": 127781002,
+        "image_id": 127781,
+        "type": "counting",
+        "question": "How many umbrellas are primary colors?",
+        "ground_truth": "1",
+        "llava_answer": "0"
+    },
+    {
+        "question_id": 181786001,
+        "image_id": 181786,
+        "type": "action",
+        "question": "What is the man doing?",
+        "ground_truth": "skiing",
+        "llava_answer": "Skiing"
+    },
+    {
+        "question_id": 554892000,
+        "image_id": 554892,
+        "type": "color",
+        "question": "What color is the grass?",
+        "ground_truth": "green",
+        "llava_answer": "Green"
+    },
+    {
+        "question_id": 181591003,
+        "image_id": 181591,
+        "type": "counting",
+        "question": "How many men are pictured here?",
+        "ground_truth": "1",
+        "llava_answer": "1"
+    },
+    {
+        "question_id": 123119000,
+        "image_id": 123119,
+        "type": "color",
+        "question": "What color is the sign?",
+        "ground_truth": "red",
+        "llava_answer": "Red"
+    },
+    {
+        "question_id": 106046000,
+        "image_id": 106046,
+        "type": "location",
+        "question": "Where is the girl looking?",
+        "ground_truth": "food",
+        "llava_answer": "At camera"
+    },
+    {
+        "question_id": 381318001,
+        "image_id": 381318,
+        "type": "object",
+        "question": "What is on the center hot dog?",
+        "ground_truth": "tomato and pickle",
+        "llava_answer": "Pickle"
+    },
+    {
+        "question_id": 137573002,
+        "image_id": 137573,
+        "type": "object",
+        "question": "What is the black object perched on the desk?",
+        "ground_truth": "umbrella",
+        "llava_answer": "Umbrella"
+    },
+    {
+        "question_id": 577880015,
+        "image_id": 577880,
+        "type": "action",
+        "question": "What is the man doing in this picture?",
+        "ground_truth": "surfing",
+        "llava_answer": "Surfing"
+    },
+    {
+        "question_id": 463611002,
+        "image_id": 463611,
+        "type": "location",
+        "question": "Where is the cat sitting?",
+        "ground_truth": "sink",
+        "llava_answer": "Sink"
+    },
+    {
+        "question_id": 268239006,
+        "image_id": 268239,
+        "type": "action",
+        "question": "What is the man doing?",
+        "ground_truth": "cooking",
+        "llava_answer": "Cooking"
+    },
+    {
+        "question_id": 513604009,
+        "image_id": 513604,
+        "type": "object",
+        "question": "What are the people holding?",
+        "ground_truth": "hot dog",
+        "llava_answer": "Hot dog"
+    },
+    {
+        "question_id": 69366000,
+        "image_id": 69366,
+        "type": "location",
+        "question": "Where is the man in the red shirt?",
+        "ground_truth": "crosswalk",
+        "llava_answer": "On sidewalk"
+    },
+    {
+        "question_id": 422918003,
+        "image_id": 422918,
+        "type": "action",
+        "question": "What is the woman doing?",
+        "ground_truth": "typing",
+        "llava_answer": "Using laptop"
+    },
+    {
+        "question_id": 495993007,
+        "image_id": 495993,
+        "type": "color",
+        "question": "What color if the umbrella in this picture?",
+        "ground_truth": "white",
+        "llava_answer": "White"
+    },
+    {
+        "question_id": 218853001,
+        "image_id": 218853,
+        "type": "object",
+        "question": "What is the metal object on the left?",
+        "ground_truth": "propeller",
+        "llava_answer": "Propeller"
+    },
+    {
+        "question_id": 44743009,
+        "image_id": 44743,
+        "type": "action",
+        "question": "What is the man doing?",
+        "ground_truth": "skateboarding",
+        "llava_answer": "Skateboarding"
+    },
+    {
+        "question_id": 572900006,
+        "image_id": 572900,
+        "type": "color",
+        "question": "What color is the frisbee?",
+        "ground_truth": "white",
+        "llava_answer": "White"
+    },
+    {
+        "question_id": 273323003,
+        "image_id": 273323,
+        "type": "location",
+        "question": "Where is the boat?",
+        "ground_truth": "water",
+        "llava_answer": "Water"
+    },
+    {
+        "question_id": 283290000,
+        "image_id": 283290,
+        "type": "action",
+        "question": "What is the person doing?",
+        "ground_truth": "flying",
+        "llava_answer": "Water skiing"
+    },
+    {
+        "question_id": 371910005,
+        "image_id": 371910,
+        "type": "action",
+        "question": "What is the person doing with the laptop?",
+        "ground_truth": "typing",
+        "llava_answer": "Typing"
+    },
+    {
+        "question_id": 226821002,
+        "image_id": 226821,
+        "type": "color",
+        "question": "What color is the tablecloth?",
+        "ground_truth": "blue",
+        "llava_answer": "Blue"
+    },
+    {
+        "question_id": 268247000,
+        "image_id": 268247,
+        "type": "location",
+        "question": "Where is the vase?",
+        "ground_truth": "on table",
+        "llava_answer": "Table"
+    },
+    {
+        "question_id": 22479003,
+        "image_id": 22479,
+        "type": "action",
+        "question": "What is he doing?",
+        "ground_truth": "skateboarding",
+        "llava_answer": "Skateboarding"
+    },
+    {
+        "question_id": 495088023,
+        "image_id": 495088,
+        "type": "counting",
+        "question": "How many ducks are there?",
+        "ground_truth": "0",
+        "llava_answer": "1"
+    },
+    {
+        "question_id": 49759003,
+        "image_id": 49759,
+        "type": "location",
+        "question": "Where are the people playing?",
+        "ground_truth": "volleyball",
+        "llava_answer": "Gym"
+    },
+    {
+        "question_id": 545583001,
+        "image_id": 545583,
+        "type": "action",
+        "question": "What is the person doing?",
+        "ground_truth": "skiing",
+        "llava_answer": "Skiing"
+    },
+    {
+        "question_id": 447160005,
+        "image_id": 447160,
+        "type": "location",
+        "question": "Where is the man flying a kite?",
+        "ground_truth": "park",
+        "llava_answer": "Park"
+    },
+    {
+        "question_id": 64723002,
+        "image_id": 64723,
+        "type": "color",
+        "question": "What color is the number on the car?",
+        "ground_truth": "black",
+        "llava_answer": "White"
+    },
+    {
+        "question_id": 280858002,
+        "image_id": 280858,
+        "type": "object",
+        "question": "What is on the table?",
+        "ground_truth": "basket",
+        "llava_answer": "Basket"
+    },
+    {
+        "question_id": 429174019,
+        "image_id": 429174,
+        "type": "location",
+        "question": "Where is the clock?",
+        "ground_truth": "tower",
+        "llava_answer": "On tower"
+    },
+    {
+        "question_id": 78429005,
+        "image_id": 78429,
+        "type": "location",
+        "question": "Where are the surfers?",
+        "ground_truth": "ocean",
+        "llava_answer": "Ocean"
+    },
+    {
+        "question_id": 375810002,
+        "image_id": 375810,
+        "type": "location",
+        "question": "Where are the women looking?",
+        "ground_truth": "out window",
+        "llava_answer": "Outside"
+    },
+    {
+        "question_id": 446909002,
+        "image_id": 446909,
+        "type": "action",
+        "question": "What is the man doing?",
+        "ground_truth": "sitting",
+        "llava_answer": "Sitting"
+    },
+    {
+        "question_id": 413852002,
+        "image_id": 413852,
+        "type": "color",
+        "question": "What color is the sky?",
+        "ground_truth": "blue",
+        "llava_answer": "Blue"
+    },
+    {
+        "question_id": 326667005,
+        "image_id": 326667,
+        "type": "counting",
+        "question": "How many birds?",
+        "ground_truth": "1",
+        "llava_answer": "1"
+    },
+    {
+        "question_id": 209544002,
+        "image_id": 209544,
+        "type": "action",
+        "question": "What is the person doing?",
+        "ground_truth": "throwing frisbee",
+        "llava_answer": "Frisbee"
+    },
+    {
+        "question_id": 539937000,
+        "image_id": 539937,
+        "type": "location",
+        "question": "Where is the kite?",
+        "ground_truth": "in sky",
+        "llava_answer": "Sky"
+    },
+    {
+        "question_id": 297425010,
+        "image_id": 297425,
+        "type": "counting",
+        "question": "How many number's are on this cake?",
+        "ground_truth": "2",
+        "llava_answer": "2"
+    },
+    {
+        "question_id": 363126006,
+        "image_id": 363126,
+        "type": "object",
+        "question": "What large object is in the distance?",
+        "ground_truth": "trees",
+        "llava_answer": "Tree"
+    },
+    {
+        "question_id": 552188003,
+        "image_id": 552188,
+        "type": "object",
+        "question": "What is the man holding in his right hand?",
+        "ground_truth": "frisbee",
+        "llava_answer": "Football"
+    },
+    {
+        "question_id": 568846000,
+        "image_id": 568846,
+        "type": "action",
+        "question": "What is the man doing to the boy?",
+        "ground_truth": "cutting hair",
+        "llava_answer": "Cutting his hair"
+    },
+    {
+        "question_id": 328596015,
+        "image_id": 328596,
+        "type": "object",
+        "question": "What is on the plate?",
+        "ground_truth": "pizza",
+        "llava_answer": "Pizza"
+    },
+    {
+        "question_id": 133933003,
+        "image_id": 133933,
+        "type": "location",
+        "question": "Where are the children?",
+        "ground_truth": "living room",
+        "llava_answer": "Living room"
+    },
+    {
+        "question_id": 448759008,
+        "image_id": 448759,
+        "type": "action",
+        "question": "What is the man doing?",
+        "ground_truth": "skiing",
+        "llava_answer": "Skiing"
+    },
+    {
+        "question_id": 458481004,
+        "image_id": 458481,
+        "type": "location",
+        "question": "Where are the cows?",
+        "ground_truth": "field",
+        "llava_answer": "Field"
+    },
+    {
+        "question_id": 223241076,
+        "image_id": 223241,
+        "type": "action",
+        "question": "What is the person doing?",
+        "ground_truth": "holding baby",
+        "llava_answer": "Holding baby"
+    },
+    {
+        "question_id": 400552001,
+        "image_id": 400552,
+        "type": "counting",
+        "question": "How many tools hanging from the fireplace?",
+        "ground_truth": "2",
+        "llava_answer": "2"
+    },
+    {
+        "question_id": 121716002,
+        "image_id": 121716,
+        "type": "action",
+        "question": "What is the man doing?",
+        "ground_truth": "skiing",
+        "llava_answer": "Skiing"
+    },
+    {
+        "question_id": 176288002,
+        "image_id": 176288,
+        "type": "color",
+        "question": "What color is the goalie's shirt?",
+        "ground_truth": "white",
+        "llava_answer": "White"
+    },
+    {
+        "question_id": 288633001,
+        "image_id": 288633,
+        "type": "location",
+        "question": "Where is the sunlight come from?",
+        "ground_truth": "sun",
+        "llava_answer": "Sky"
+    },
+    {
+        "question_id": 267251003,
+        "image_id": 267251,
+        "type": "action",
+        "question": "What is the woman doing with the ball?",
+        "ground_truth": "hitting",
+        "llava_answer": "Hitting it"
+    },
+    {
+        "question_id": 229946002,
+        "image_id": 229946,
+        "type": "object",
+        "question": "What is in the water?",
+        "ground_truth": "elephant",
+        "llava_answer": "Elephant"
+    },
+    {
+        "question_id": 246105002,
+        "image_id": 246105,
+        "type": "location",
+        "question": "Where are the wine barrels?",
+        "ground_truth": "behind people",
+        "llava_answer": "Wall"
+    },
+    {
+        "question_id": 16879004,
+        "image_id": 16879,
+        "type": "location",
+        "question": "Where are the men playing Frisbee?",
+        "ground_truth": "field",
+        "llava_answer": "Field"
+    },
+    {
+        "question_id": 55840003,
+        "image_id": 55840,
+        "type": "color",
+        "question": "What color is the cat?",
+        "ground_truth": "black",
+        "llava_answer": "Black"
+    },
+    {
+        "question_id": 489407006,
+        "image_id": 489407,
+        "type": "counting",
+        "question": "How many people are shown?",
+        "ground_truth": "2",
+        "llava_answer": "2"
+    },
+    {
+        "question_id": 458750001,
+        "image_id": 458750,
+        "type": "counting",
+        "question": "How many children are there?",
+        "ground_truth": "3",
+        "llava_answer": "0"
+    },
+    {
+        "question_id": 437494009,
+        "image_id": 437494,
+        "type": "object",
+        "question": "What animal is on the water?",
+        "ground_truth": "dog",
+        "llava_answer": "Dog"
+    },
+    {
+        "question_id": 101053026,
+        "image_id": 101053,
+        "type": "location",
+        "question": "Where is the bus?",
+        "ground_truth": "bus stop",
+        "llava_answer": "Street"
+    },
+    {
+        "question_id": 260105004,
+        "image_id": 260105,
+        "type": "counting",
+        "question": "How many egg yolks are visible?",
+        "ground_truth": "3",
+        "llava_answer": "2"
+    },
+    {
+        "question_id": 181591007,
+        "image_id": 181591,
+        "type": "action",
+        "question": "What is he doing?",
+        "ground_truth": "talking",
+        "llava_answer": "Talking on phone"
+    },
+    {
+        "question_id": 228344001,
+        "image_id": 228344,
+        "type": "object",
+        "question": "Who is holding the racket?",
+        "ground_truth": "woman",
+        "llava_answer": "Woman"
+    },
+    {
+        "question_id": 248112015,
+        "image_id": 248112,
+        "type": "action",
+        "question": "What is the person doing?",
+        "ground_truth": "playing tennis",
+        "llava_answer": "Playing tennis"
+    },
+    {
+        "question_id": 207275002,
+        "image_id": 207275,
+        "type": "action",
+        "question": "What is he doing?",
+        "ground_truth": "playing wii",
+        "llava_answer": "Playing wii"
+    },
+    {
+        "question_id": 211491001,
+        "image_id": 211491,
+        "type": "object",
+        "question": "What animal are they looking at?",
+        "ground_truth": "seagulls",
+        "llava_answer": "Birds"
+    },
+    {
+        "question_id": 358903000,
+        "image_id": 358903,
+        "type": "action",
+        "question": "What are the people doing?",
+        "ground_truth": "water skiing",
+        "llava_answer": "Water skiing"
+    },
+    {
+        "question_id": 418219004,
+        "image_id": 418219,
+        "type": "color",
+        "question": "What color is the car on the left?",
+        "ground_truth": "white",
+        "llava_answer": "White"
+    },
+    {
+        "question_id": 344741009,
+        "image_id": 344741,
+        "type": "action",
+        "question": "What is the woman doing?",
+        "ground_truth": "laughing",
+        "llava_answer": "Laughing"
+    },
+    {
+        "question_id": 384616004,
+        "image_id": 384616,
+        "type": "color",
+        "question": "What color is the hydrant?",
+        "ground_truth": "red",
+        "llava_answer": "Red"
+    },
+    {
+        "question_id": 427980001,
+        "image_id": 427980,
+        "type": "object",
+        "question": "What kind of pizza is the woman holding?",
+        "ground_truth": "cheese",
+        "llava_answer": "Cheese"
+    },
+    {
+        "question_id": 97754000,
+        "image_id": 97754,
+        "type": "counting",
+        "question": "How many doors does the plane have?",
+        "ground_truth": "3",
+        "llava_answer": "2"
+    },
+    {
+        "question_id": 209753005,
+        "image_id": 209753,
+        "type": "object",
+        "question": "What is in her hair?",
+        "ground_truth": "headband",
+        "llava_answer": "Headband"
+    },
+    {
+        "question_id": 181591006,
+        "image_id": 181591,
+        "type": "location",
+        "question": "Where is he at?",
+        "ground_truth": "salon",
+        "llava_answer": "Salon"
+    },
+    {
+        "question_id": 217009004,
+        "image_id": 217009,
+        "type": "object",
+        "question": "What is inside the bag?",
+        "ground_truth": "groceries",
+        "llava_answer": "Trash"
+    },
+    {
+        "question_id": 393372013,
+        "image_id": 393372,
+        "type": "color",
+        "question": "What color hair does the woman have?",
+        "ground_truth": "purple",
+        "llava_answer": "Purple"
+    },
+    {
+        "question_id": 337502001,
+        "image_id": 337502,
+        "type": "location",
+        "question": "Where is this pizza located right now?",
+        "ground_truth": "oven",
+        "llava_answer": "Oven"
+    },
+    {
+        "question_id": 199358000,
+        "image_id": 199358,
+        "type": "object",
+        "question": "What is on the bed?",
+        "ground_truth": "suitcases",
+        "llava_answer": "Suitcase"
+    },
+    {
+        "question_id": 301188002,
+        "image_id": 301188,
+        "type": "counting",
+        "question": "How many bikes are in the picture?",
+        "ground_truth": "5",
+        "llava_answer": "5"
+    },
+    {
+        "question_id": 508291003,
+        "image_id": 508291,
+        "type": "object",
+        "question": "Is this animal in an enclosure?",
+        "ground_truth": "no",
+        "llava_answer": "No"
+    },
+    {
+        "question_id": 551001002,
+        "image_id": 551001,
+        "type": "location",
+        "question": "Where is the ball?",
+        "ground_truth": "womans hand",
+        "llava_answer": "In hand"
+    },
+    {
+        "question_id": 460266004,
+        "image_id": 460266,
+        "type": "counting",
+        "question": "How many folks are in the picture?",
+        "ground_truth": "1",
+        "llava_answer": "2"
+    },
+    {
+        "question_id": 475330001,
+        "image_id": 475330,
+        "type": "color",
+        "question": "What color is the bear?",
+        "ground_truth": "brown",
+        "llava_answer": "Brown"
+    },
+    {
+        "question_id": 359947002,
+        "image_id": 359947,
+        "type": "action",
+        "question": "What is the woman doing?",
+        "ground_truth": "taking picture",
+        "llava_answer": "Taking picture"
+    },
+    {
+        "question_id": 207925001,
+        "image_id": 207925,
+        "type": "color",
+        "question": "What color are the chairs?",
+        "ground_truth": "green",
+        "llava_answer": "Green"
+    },
+    {
+        "question_id": 447194008,
+        "image_id": 447194,
+        "type": "counting",
+        "question": "How many zebras?",
+        "ground_truth": "1",
+        "llava_answer": "2"
+    },
+    {
+        "question_id": 283432015,
+        "image_id": 283432,
+        "type": "color",
+        "question": "What color is the roof?",
+        "ground_truth": "white",
+        "llava_answer": "Gray"
+    },
+    {
+        "question_id": 79920001,
+        "image_id": 79920,
+        "type": "location",
+        "question": "Where are framed pictures?",
+        "ground_truth": "fireplace",
+        "llava_answer": "Fireplace"
+    },
+    {
+        "question_id": 199540003,
+        "image_id": 199540,
+        "type": "object",
+        "question": "What is the girl holding?",
+        "ground_truth": "scissors",
+        "llava_answer": "Scissors"
+    },
+    {
+        "question_id": 379158003,
+        "image_id": 379158,
+        "type": "counting",
+        "question": "How many toilets?",
+        "ground_truth": "2",
+        "llava_answer": "1"
+    },
+    {
+        "question_id": 290595005,
+        "image_id": 290595,
+        "type": "location",
+        "question": "Where is this bench?",
+        "ground_truth": "in woods",
+        "llava_answer": "Forest"
+    },
+    {
+        "question_id": 100661002,
+        "image_id": 100661,
+        "type": "counting",
+        "question": "How many zebras do you see?",
+        "ground_truth": "4",
+        "llava_answer": "4"
+    },
+    {
+        "question_id": 155873000,
+        "image_id": 155873,
+        "type": "color",
+        "question": "What color is the grass?",
+        "ground_truth": "green",
+        "llava_answer": "Green"
+    },
+    {
+        "question_id": 54627009,
+        "image_id": 54627,
+        "type": "object",
+        "question": "What animal is in the field?",
+        "ground_truth": "horses",
+        "llava_answer": "Horse"
+    }
+]

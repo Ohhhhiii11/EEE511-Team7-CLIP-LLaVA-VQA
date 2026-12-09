@@ -1,0 +1,1610 @@
+{
+    "clip_wrong_llava_correct": [
+        {
+            "question_id": 524450012,
+            "image_id": 524450,
+            "type": "object",
+            "question": "What is the man holding?",
+            "ground_truth": "bag",
+            "options": [
+                "book",
+                "bag",
+                "bottle",
+                "camera"
+            ],
+            "clip_prediction": "camera",
+            "llava_prediction": "bag",
+            "group": "clip_wrong_llava_correct"
+        },
+        {
+            "question_id": 131115002,
+            "image_id": 131115,
+            "type": "counting",
+            "question": "How many people are on the field?",
+            "ground_truth": "3",
+            "options": [
+                "3",
+                "0",
+                "6",
+                "1"
+            ],
+            "clip_prediction": "1",
+            "llava_prediction": "3",
+            "group": "clip_wrong_llava_correct"
+        },
+        {
+            "question_id": 262197007,
+            "image_id": 262197,
+            "type": "counting",
+            "question": "How many umbrellas do you see?",
+            "ground_truth": "0",
+            "options": [
+                "3",
+                "0",
+                "2",
+                "4"
+            ],
+            "clip_prediction": "3",
+            "llava_prediction": "0",
+            "group": "clip_wrong_llava_correct"
+        },
+        {
+            "question_id": 262197009,
+            "image_id": 262197,
+            "type": "object",
+            "question": "What is on the boy's back walking?",
+            "ground_truth": "backpack",
+            "options": [
+                "backpack",
+                "bicycle",
+                "food",
+                "bag"
+            ],
+            "clip_prediction": "bicycle",
+            "llava_prediction": "backpack",
+            "group": "clip_wrong_llava_correct"
+        },
+        {
+            "question_id": 241002,
+            "image_id": 241,
+            "type": "object",
+            "question": "What is on the floor next to the lady?",
+            "ground_truth": "purse",
+            "options": [
+                "book",
+                "food",
+                "purse",
+                "graffiti"
+            ],
+            "clip_prediction": "food",
+            "llava_prediction": "purse",
+            "group": "clip_wrong_llava_correct"
+        },
+        {
+            "question_id": 393423001,
+            "image_id": 393423,
+            "type": "location",
+            "question": "Where are the giraffes?",
+            "ground_truth": "field",
+            "options": [
+                "on floor",
+                "field",
+                "in room",
+                "bench"
+            ],
+            "clip_prediction": "bench",
+            "llava_prediction": "field",
+            "group": "clip_wrong_llava_correct"
+        },
+        {
+            "question_id": 262162001,
+            "image_id": 262162,
+            "type": "counting",
+            "question": "How many beds?",
+            "ground_truth": "1",
+            "options": [
+                "4",
+                "2",
+                "0",
+                "1"
+            ],
+            "clip_prediction": "0",
+            "llava_prediction": "1",
+            "group": "clip_wrong_llava_correct"
+        },
+        {
+            "question_id": 338002,
+            "image_id": 338,
+            "type": "action",
+            "question": "What is the man doing?",
+            "ground_truth": "writing",
+            "options": [
+                "walking",
+                "snowboarding",
+                "talking on phone",
+                "writing"
+            ],
+            "clip_prediction": "talking on phone",
+            "llava_prediction": "writing",
+            "group": "clip_wrong_llava_correct"
+        },
+        {
+            "question_id": 393513002,
+            "image_id": 393513,
+            "type": "location",
+            "question": "Where is the sun shining from?",
+            "ground_truth": "sky",
+            "options": [
+                "parking lot",
+                "in room",
+                "sky",
+                "on ground"
+            ],
+            "clip_prediction": "on ground",
+            "llava_prediction": "sky",
+            "group": "clip_wrong_llava_correct"
+        },
+        {
+            "question_id": 524450024,
+            "image_id": 524450,
+            "type": "location",
+            "question": "Where is the bus located?",
+            "ground_truth": "parking lot",
+            "options": [
+                "inside building",
+                "parking lot",
+                "sidewalk",
+                "bench"
+            ],
+            "clip_prediction": "inside building",
+            "llava_prediction": "parking lot",
+            "group": "clip_wrong_llava_correct"
+        },
+        {
+            "question_id": 393284015,
+            "image_id": 393284,
+            "type": "color",
+            "question": "What color is the man's jacket?",
+            "ground_truth": "red",
+            "options": [
+                "brown",
+                "white",
+                "yellow",
+                "red"
+            ],
+            "clip_prediction": "yellow",
+            "llava_prediction": "red",
+            "group": "clip_wrong_llava_correct"
+        },
+        {
+            "question_id": 262228005,
+            "image_id": 262228,
+            "type": "object",
+            "question": "What is on the ground?",
+            "ground_truth": "bricks",
+            "options": [
+                "bricks",
+                "bicycle",
+                "cup",
+                "car"
+            ],
+            "clip_prediction": "bicycle",
+            "llava_prediction": "bricks",
+            "group": "clip_wrong_llava_correct"
+        },
+        {
+            "question_id": 393254002,
+            "image_id": 393254,
+            "type": "location",
+            "question": "Where is the camping tent?",
+            "ground_truth": "woods",
+            "options": [
+                "bench",
+                "sidewalk",
+                "street",
+                "woods"
+            ],
+            "clip_prediction": "street",
+            "llava_prediction": "woods",
+            "group": "clip_wrong_llava_correct"
+        },
+        {
+            "question_id": 262162005,
+            "image_id": 262162,
+            "type": "counting",
+            "question": "How many sources of light are there?",
+            "ground_truth": "1",
+            "options": [
+                "0",
+                "1",
+                "2",
+                "5"
+            ],
+            "clip_prediction": "2",
+            "llava_prediction": "1",
+            "group": "clip_wrong_llava_correct"
+        },
+        {
+            "question_id": 393282008,
+            "image_id": 393282,
+            "type": "object",
+            "question": "What is in front of the giraffe?",
+            "ground_truth": "dirt",
+            "options": [
+                "book",
+                "dirt",
+                "phone",
+                "backpack"
+            ],
+            "clip_prediction": "phone",
+            "llava_prediction": "dirt",
+            "group": "clip_wrong_llava_correct"
+        },
+        {
+            "question_id": 131612000,
+            "image_id": 131612,
+            "type": "action",
+            "question": "What is the man doing with the horse?",
+            "ground_truth": "riding",
+            "options": [
+                "drinking",
+                "riding",
+                "taking photo",
+                "writing"
+            ],
+            "clip_prediction": "taking photo",
+            "llava_prediction": "riding",
+            "group": "clip_wrong_llava_correct"
+        },
+        {
+            "question_id": 393226001,
+            "image_id": 393226,
+            "type": "counting",
+            "question": "How many photo's can you see?",
+            "ground_truth": "1",
+            "options": [
+                "1",
+                "0",
+                "3",
+                "2"
+            ],
+            "clip_prediction": "2",
+            "llava_prediction": "1",
+            "group": "clip_wrong_llava_correct"
+        },
+        {
+            "question_id": 262162022,
+            "image_id": 262162,
+            "type": "counting",
+            "question": "How many frames are on the wall?",
+            "ground_truth": "7",
+            "options": [
+                "7",
+                "8",
+                "5",
+                "10"
+            ],
+            "clip_prediction": "5",
+            "llava_prediction": "7",
+            "group": "clip_wrong_llava_correct"
+        },
+        {
+            "question_id": 262227003,
+            "image_id": 262227,
+            "type": "color",
+            "question": "What color is the ribbon?",
+            "ground_truth": "purple",
+            "options": [
+                "yellow",
+                "purple",
+                "orange",
+                "brown"
+            ],
+            "clip_prediction": "brown",
+            "llava_prediction": "purple",
+            "group": "clip_wrong_llava_correct"
+        },
+        {
+            "question_id": 262161015,
+            "image_id": 262161,
+            "type": "color",
+            "question": "What color is the seat?",
+            "ground_truth": "black",
+            "options": [
+                "pink",
+                "yellow",
+                "orange",
+                "black"
+            ],
+            "clip_prediction": "yellow",
+            "llava_prediction": "black",
+            "group": "clip_wrong_llava_correct"
+        },
+        {
+            "question_id": 262189001,
+            "image_id": 262189,
+            "type": "color",
+            "question": "What color is the Salisbury Rd. sign?",
+            "ground_truth": "white",
+            "options": [
+                "white",
+                "gray",
+                "pink",
+                "orange"
+            ],
+            "clip_prediction": "orange",
+            "llava_prediction": "white",
+            "group": "clip_wrong_llava_correct"
+        },
+        {
+            "question_id": 524436001,
+            "image_id": 524436,
+            "type": "location",
+            "question": "Where are they sitting?",
+            "ground_truth": "bench",
+            "options": [
+                "bench",
+                "in room",
+                "bike rack",
+                "beach"
+            ],
+            "clip_prediction": "bike rack",
+            "llava_prediction": "bench",
+            "group": "clip_wrong_llava_correct"
+        },
+        {
+            "question_id": 393288003,
+            "image_id": 393288,
+            "type": "location",
+            "question": "Where are the cars?",
+            "ground_truth": "street",
+            "options": [
+                "street",
+                "on wall",
+                "sidewalk",
+                "inside building"
+            ],
+            "clip_prediction": "inside building",
+            "llava_prediction": "street",
+            "group": "clip_wrong_llava_correct"
+        },
+        {
+            "question_id": 393266002,
+            "image_id": 393266,
+            "type": "color",
+            "question": "What color is the plant?",
+            "ground_truth": "green",
+            "options": [
+                "black",
+                "green",
+                "brown",
+                "blue"
+            ],
+            "clip_prediction": "brown",
+            "llava_prediction": "green",
+            "group": "clip_wrong_llava_correct"
+        },
+        {
+            "question_id": 262162023,
+            "image_id": 262162,
+            "type": "color",
+            "question": "What color are the walls?",
+            "ground_truth": "white",
+            "options": [
+                "pink",
+                "brown",
+                "white",
+                "green"
+            ],
+            "clip_prediction": "brown",
+            "llava_prediction": "white",
+            "group": "clip_wrong_llava_correct"
+        },
+        {
+            "question_id": 393226000,
+            "image_id": 393226,
+            "type": "action",
+            "question": "What is the man doing in the street?",
+            "ground_truth": "walking",
+            "options": [
+                "walking",
+                "watching",
+                "driving",
+                "running"
+            ],
+            "clip_prediction": "driving",
+            "llava_prediction": "walking",
+            "group": "clip_wrong_llava_correct"
+        }
+    ],
+    "clip_correct_llava_wrong": [
+        {
+            "question_id": 131390003,
+            "image_id": 131390,
+            "type": "object",
+            "question": "What kind of animals are sitting in the grass?",
+            "ground_truth": "cows",
+            "options": [
+                "goat",
+                "bison",
+                "cows",
+                "elephant"
+            ],
+            "clip_prediction": "cows",
+            "llava_prediction": "bison",
+            "group": "clip_correct_llava_wrong"
+        },
+        {
+            "question_id": 262197008,
+            "image_id": 262197,
+            "type": "counting",
+            "question": "How many colors is the building on the right painted?",
+            "ground_truth": "1",
+            "options": [
+                "4",
+                "2",
+                "1",
+                "5"
+            ],
+            "clip_prediction": "1",
+            "llava_prediction": "4",
+            "group": "clip_correct_llava_wrong"
+        },
+        {
+            "question_id": 262162026,
+            "image_id": 262162,
+            "type": "object",
+            "question": "What animal print does that chair resemble?",
+            "ground_truth": "none",
+            "options": [
+                "horse",
+                "none",
+                "elephant",
+                "bird"
+            ],
+            "clip_prediction": "none",
+            "llava_prediction": "horse",
+            "group": "clip_correct_llava_wrong"
+        },
+        {
+            "question_id": 393288001,
+            "image_id": 393288,
+            "type": "color",
+            "question": "What color is the dome shaped roof in the back?",
+            "ground_truth": "gray",
+            "options": [
+                "brown",
+                "gray",
+                "blue",
+                "purple"
+            ],
+            "clip_prediction": "gray",
+            "llava_prediction": "brown",
+            "group": "clip_correct_llava_wrong"
+        },
+        {
+            "question_id": 132024002,
+            "image_id": 132024,
+            "type": "action",
+            "question": "What is the man doing?",
+            "ground_truth": "skiing",
+            "options": [
+                "taking photo",
+                "skiing",
+                "reading",
+                "writing"
+            ],
+            "clip_prediction": "skiing",
+            "llava_prediction": "taking photo",
+            "group": "clip_correct_llava_wrong"
+        },
+        {
+            "question_id": 262197000,
+            "image_id": 262197,
+            "type": "counting",
+            "question": "How many skyscrapers are there?",
+            "ground_truth": "2",
+            "options": [
+                "2",
+                "3",
+                "4",
+                "1"
+            ],
+            "clip_prediction": "2",
+            "llava_prediction": "3",
+            "group": "clip_correct_llava_wrong"
+        }
+    ],
+    "both_wrong": [
+        {
+            "question_id": 393277004,
+            "image_id": 393277,
+            "type": "color",
+            "question": "What color is the sky?",
+            "ground_truth": "blue",
+            "options": [
+                "blue",
+                "red",
+                "green",
+                "white"
+            ],
+            "clip_prediction": "green",
+            "llava_prediction": "white",
+            "group": "both_wrong"
+        },
+        {
+            "question_id": 524450001,
+            "image_id": 524450,
+            "type": "location",
+            "question": "Where are the ducks?",
+            "ground_truth": "nowhere",
+            "options": [
+                "on floor",
+                "nowhere",
+                "in room",
+                "backpack"
+            ],
+            "clip_prediction": "on floor",
+            "llava_prediction": "on floor",
+            "group": "both_wrong"
+        },
+        {
+            "question_id": 263664004,
+            "image_id": 263664,
+            "type": "action",
+            "question": "What are the people doing?",
+            "ground_truth": "riding scooter",
+            "options": [
+                "riding",
+                "watching",
+                "standing",
+                "riding scooter"
+            ],
+            "clip_prediction": "riding",
+            "llava_prediction": "riding",
+            "group": "both_wrong"
+        },
+        {
+            "question_id": 262162021,
+            "image_id": 262162,
+            "type": "counting",
+            "question": "How many seats are there?",
+            "ground_truth": "1",
+            "options": [
+                "5",
+                "2",
+                "1",
+                "3"
+            ],
+            "clip_prediction": "2",
+            "llava_prediction": "2",
+            "group": "both_wrong"
+        },
+        {
+            "question_id": 262162003,
+            "image_id": 262162,
+            "type": "counting",
+            "question": "How many pictures are there?",
+            "ground_truth": "7",
+            "options": [
+                "11",
+                "9",
+                "7",
+                "5"
+            ],
+            "clip_prediction": "9",
+            "llava_prediction": "5",
+            "group": "both_wrong"
+        },
+        {
+            "question_id": 131131002,
+            "image_id": 131131,
+            "type": "counting",
+            "question": "How many cats are in the image?",
+            "ground_truth": "2",
+            "options": [
+                "3",
+                "2",
+                "1",
+                "5"
+            ],
+            "clip_prediction": "1",
+            "llava_prediction": "1",
+            "group": "both_wrong"
+        },
+        {
+            "question_id": 262162018,
+            "image_id": 262162,
+            "type": "counting",
+            "question": "How many chairs are in the photo?",
+            "ground_truth": "1",
+            "options": [
+                "2",
+                "5",
+                "1",
+                "4"
+            ],
+            "clip_prediction": "2",
+            "llava_prediction": "2",
+            "group": "both_wrong"
+        },
+        {
+            "question_id": 42000,
+            "image_id": 42,
+            "type": "color",
+            "question": "What color are the gym shoes?",
+            "ground_truth": "white",
+            "options": [
+                "pink",
+                "green",
+                "black",
+                "white"
+            ],
+            "clip_prediction": "black",
+            "llava_prediction": "pink",
+            "group": "both_wrong"
+        },
+        {
+            "question_id": 262162029,
+            "image_id": 262162,
+            "type": "counting",
+            "question": "How many pictures on the wall?",
+            "ground_truth": "7",
+            "options": [
+                "11",
+                "7",
+                "3",
+                "8"
+            ],
+            "clip_prediction": "3",
+            "llava_prediction": "3",
+            "group": "both_wrong"
+        },
+        {
+            "question_id": 393277009,
+            "image_id": 393277,
+            "type": "color",
+            "question": "What color is the building the background?",
+            "ground_truth": "gray",
+            "options": [
+                "brown",
+                "purple",
+                "red",
+                "gray"
+            ],
+            "clip_prediction": "red",
+            "llava_prediction": "red",
+            "group": "both_wrong"
+        },
+        {
+            "question_id": 262197005,
+            "image_id": 262197,
+            "type": "counting",
+            "question": "How many stories is the building on the left?",
+            "ground_truth": "3",
+            "options": [
+                "6",
+                "3",
+                "5",
+                "2"
+            ],
+            "clip_prediction": "2",
+            "llava_prediction": "6",
+            "group": "both_wrong"
+        },
+        {
+            "question_id": 262197010,
+            "image_id": 262197,
+            "type": "counting",
+            "question": "How many modes of transportation are depicted?",
+            "ground_truth": "0",
+            "options": [
+                "2",
+                "4",
+                "1",
+                "0"
+            ],
+            "clip_prediction": "4",
+            "llava_prediction": "2",
+            "group": "both_wrong"
+        }
+    ],
+    "both_correct": [
+        {
+            "question_id": 263011002,
+            "image_id": 263011,
+            "type": "action",
+            "question": "What are the people doing?",
+            "ground_truth": "walking",
+            "options": [
+                "eating",
+                "reading",
+                "walking",
+                "running"
+            ],
+            "clip_prediction": "walking",
+            "llava_prediction": "walking",
+            "group": "both_correct"
+        },
+        {
+            "question_id": 262509009,
+            "image_id": 262509,
+            "type": "location",
+            "question": "Where is the green boat located?",
+            "ground_truth": "water",
+            "options": [
+                "beach",
+                "parking lot",
+                "water",
+                "sidewalk"
+            ],
+            "clip_prediction": "water",
+            "llava_prediction": "water",
+            "group": "both_correct"
+        },
+        {
+            "question_id": 524577017,
+            "image_id": 524577,
+            "type": "location",
+            "question": "Where are the clocks?",
+            "ground_truth": "on wall",
+            "options": [
+                "water",
+                "forest",
+                "woods",
+                "on wall"
+            ],
+            "clip_prediction": "on wall",
+            "llava_prediction": "on wall",
+            "group": "both_correct"
+        },
+        {
+            "question_id": 524575003,
+            "image_id": 524575,
+            "type": "object",
+            "question": "What animal is in front of their giraffes?",
+            "ground_truth": "buffalo",
+            "options": [
+                "buffalo",
+                "dog",
+                "giraffe",
+                "sheep"
+            ],
+            "clip_prediction": "buffalo",
+            "llava_prediction": "buffalo",
+            "group": "both_correct"
+        },
+        {
+            "question_id": 131390002,
+            "image_id": 131390,
+            "type": "object",
+            "question": "What animal is in this scene?",
+            "ground_truth": "bison",
+            "options": [
+                "bison",
+                "buffalo",
+                "cat",
+                "bear"
+            ],
+            "clip_prediction": "bison",
+            "llava_prediction": "bison",
+            "group": "both_correct"
+        },
+        {
+            "question_id": 524459000,
+            "image_id": 524459,
+            "type": "object",
+            "question": "What kind of animal is on the Guinness poster?",
+            "ground_truth": "toucan",
+            "options": [
+                "dog",
+                "bird",
+                "buffalo",
+                "toucan"
+            ],
+            "clip_prediction": "toucan",
+            "llava_prediction": "toucan",
+            "group": "both_correct"
+        },
+        {
+            "question_id": 262162002,
+            "image_id": 262162,
+            "type": "color",
+            "question": "What color is the bedspread?",
+            "ground_truth": "white",
+            "options": [
+                "orange",
+                "white",
+                "yellow",
+                "pink"
+            ],
+            "clip_prediction": "white",
+            "llava_prediction": "white",
+            "group": "both_correct"
+        },
+        {
+            "question_id": 395001,
+            "image_id": 395,
+            "type": "action",
+            "question": "What is the man doing?",
+            "ground_truth": "talking on phone",
+            "options": [
+                "running",
+                "writing",
+                "talking on phone",
+                "skiing"
+            ],
+            "clip_prediction": "talking on phone",
+            "llava_prediction": "talking on phone",
+            "group": "both_correct"
+        },
+        {
+            "question_id": 174989001,
+            "image_id": 174989,
+            "type": "action",
+            "question": "What are the people doing?",
+            "ground_truth": "talking on phone",
+            "options": [
+                "talking on phone",
+                "standing",
+                "writing",
+                "eating"
+            ],
+            "clip_prediction": "talking on phone",
+            "llava_prediction": "talking on phone",
+            "group": "both_correct"
+        },
+        {
+            "question_id": 263223003,
+            "image_id": 263223,
+            "type": "action",
+            "question": "What is the person doing?",
+            "ground_truth": "skiing",
+            "options": [
+                "skiing",
+                "holding phone",
+                "reading",
+                "drinking"
+            ],
+            "clip_prediction": "skiing",
+            "llava_prediction": "skiing",
+            "group": "both_correct"
+        },
+        {
+            "question_id": 262161007,
+            "image_id": 262161,
+            "type": "color",
+            "question": "What color is the bike on the right?",
+            "ground_truth": "gray",
+            "options": [
+                "gray",
+                "purple",
+                "black",
+                "blue"
+            ],
+            "clip_prediction": "gray",
+            "llava_prediction": "gray",
+            "group": "both_correct"
+        },
+        {
+            "question_id": 360001,
+            "image_id": 360,
+            "type": "action",
+            "question": "What is the person doing in the air?",
+            "ground_truth": "snowboarding",
+            "options": [
+                "flying kite",
+                "sitting",
+                "snowboarding",
+                "talking on phone"
+            ],
+            "clip_prediction": "snowboarding",
+            "llava_prediction": "snowboarding",
+            "group": "both_correct"
+        },
+        {
+            "question_id": 393411001,
+            "image_id": 393411,
+            "type": "object",
+            "question": "What is on the train?",
+            "ground_truth": "graffiti",
+            "options": [
+                "graffiti",
+                "book",
+                "boat",
+                "cup"
+            ],
+            "clip_prediction": "graffiti",
+            "llava_prediction": "graffiti",
+            "group": "both_correct"
+        },
+        {
+            "question_id": 262242003,
+            "image_id": 262242,
+            "type": "color",
+            "question": "What color is the court?",
+            "ground_truth": "green",
+            "options": [
+                "orange",
+                "blue",
+                "green",
+                "red"
+            ],
+            "clip_prediction": "green",
+            "llava_prediction": "green",
+            "group": "both_correct"
+        },
+        {
+            "question_id": 131159000,
+            "image_id": 131159,
+            "type": "location",
+            "question": "Where is the bear sitting?",
+            "ground_truth": "car floor",
+            "options": [
+                "sidewalk",
+                "car floor",
+                "parking lot",
+                "beach"
+            ],
+            "clip_prediction": "car floor",
+            "llava_prediction": "car floor",
+            "group": "both_correct"
+        },
+        {
+            "question_id": 174989002,
+            "image_id": 174989,
+            "type": "action",
+            "question": "What is the man doing with his left hand?",
+            "ground_truth": "holding phone",
+            "options": [
+                "reading",
+                "standing",
+                "holding phone",
+                "skiing"
+            ],
+            "clip_prediction": "holding phone",
+            "llava_prediction": "holding phone",
+            "group": "both_correct"
+        },
+        {
+            "question_id": 74001,
+            "image_id": 74,
+            "type": "location",
+            "question": "Where is the dog laying?",
+            "ground_truth": "sidewalk",
+            "options": [
+                "outside",
+                "in room",
+                "woods",
+                "sidewalk"
+            ],
+            "clip_prediction": "sidewalk",
+            "llava_prediction": "sidewalk",
+            "group": "both_correct"
+        },
+        {
+            "question_id": 131539010,
+            "image_id": 131539,
+            "type": "action",
+            "question": "What are the people doing?",
+            "ground_truth": "skiing",
+            "options": [
+                "snowboarding",
+                "holding phone",
+                "drinking",
+                "skiing"
+            ],
+            "clip_prediction": "skiing",
+            "llava_prediction": "skiing",
+            "group": "both_correct"
+        },
+        {
+            "question_id": 262275004,
+            "image_id": 262275,
+            "type": "object",
+            "question": "What is on the little girls head?",
+            "ground_truth": "helmet",
+            "options": [
+                "boat",
+                "bicycle",
+                "helmet",
+                "clock"
+            ],
+            "clip_prediction": "helmet",
+            "llava_prediction": "helmet",
+            "group": "both_correct"
+        },
+        {
+            "question_id": 393277016,
+            "image_id": 393277,
+            "type": "object",
+            "question": "What is in the tower?",
+            "ground_truth": "clock",
+            "options": [
+                "chair",
+                "train",
+                "backpack",
+                "clock"
+            ],
+            "clip_prediction": "clock",
+            "llava_prediction": "clock",
+            "group": "both_correct"
+        },
+        {
+            "question_id": 437010003,
+            "image_id": 437010,
+            "type": "action",
+            "question": "What is the woman doing with the cell phone?",
+            "ground_truth": "talking",
+            "options": [
+                "running",
+                "riding",
+                "holding phone",
+                "talking"
+            ],
+            "clip_prediction": "talking",
+            "llava_prediction": "talking",
+            "group": "both_correct"
+        },
+        {
+            "question_id": 569007,
+            "image_id": 569,
+            "type": "action",
+            "question": "What is the man doing?",
+            "ground_truth": "flying kite",
+            "options": [
+                "drinking",
+                "skiing",
+                "flying kite",
+                "watching"
+            ],
+            "clip_prediction": "flying kite",
+            "llava_prediction": "flying kite",
+            "group": "both_correct"
+        },
+        {
+            "question_id": 393277015,
+            "image_id": 393277,
+            "type": "color",
+            "question": "What color is the dome of the building off in the distance?",
+            "ground_truth": "red",
+            "options": [
+                "red",
+                "yellow",
+                "brown",
+                "orange"
+            ],
+            "clip_prediction": "red",
+            "llava_prediction": "red",
+            "group": "both_correct"
+        },
+        {
+            "question_id": 436936002,
+            "image_id": 436936,
+            "type": "object",
+            "question": "What animal is this?",
+            "ground_truth": "bear",
+            "options": [
+                "dog",
+                "bison",
+                "bear",
+                "buffalo"
+            ],
+            "clip_prediction": "bear",
+            "llava_prediction": "bear",
+            "group": "both_correct"
+        },
+        {
+            "question_id": 262228004,
+            "image_id": 262228,
+            "type": "location",
+            "question": "Where are these bicycles chained at?",
+            "ground_truth": "bike rack",
+            "options": [
+                "bike rack",
+                "water",
+                "park",
+                "inside building"
+            ],
+            "clip_prediction": "bike rack",
+            "llava_prediction": "bike rack",
+            "group": "both_correct"
+        },
+        {
+            "question_id": 131089000,
+            "image_id": 131089,
+            "type": "color",
+            "question": "What color is the grass in this picture?",
+            "ground_truth": "green",
+            "options": [
+                "white",
+                "brown",
+                "blue",
+                "green"
+            ],
+            "clip_prediction": "green",
+            "llava_prediction": "green",
+            "group": "both_correct"
+        },
+        {
+            "question_id": 525170000,
+            "image_id": 525170,
+            "type": "action",
+            "question": "What is the woman doing?",
+            "ground_truth": "eating",
+            "options": [
+                "standing",
+                "riding",
+                "eating",
+                "running"
+            ],
+            "clip_prediction": "eating",
+            "llava_prediction": "eating",
+            "group": "both_correct"
+        },
+        {
+            "question_id": 262460000,
+            "image_id": 262460,
+            "type": "object",
+            "question": "What is in the background on the shelves?",
+            "ground_truth": "shirts",
+            "options": [
+                "graffiti",
+                "clock",
+                "shirts",
+                "boat"
+            ],
+            "clip_prediction": "shirts",
+            "llava_prediction": "shirts",
+            "group": "both_correct"
+        },
+        {
+            "question_id": 962002,
+            "image_id": 962,
+            "type": "action",
+            "question": "What is the man doing?",
+            "ground_truth": "playing tennis",
+            "options": [
+                "standing",
+                "running",
+                "taking photo",
+                "playing tennis"
+            ],
+            "clip_prediction": "playing tennis",
+            "llava_prediction": "playing tennis",
+            "group": "both_correct"
+        },
+        {
+            "question_id": 262175001,
+            "image_id": 262175,
+            "type": "location",
+            "question": "Where was the picture taken of the man?",
+            "ground_truth": "forest",
+            "options": [
+                "outside",
+                "inside building",
+                "forest",
+                "in room"
+            ],
+            "clip_prediction": "forest",
+            "llava_prediction": "forest",
+            "group": "both_correct"
+        },
+        {
+            "question_id": 393267000,
+            "image_id": 393267,
+            "type": "color",
+            "question": "What color is the woman's shirt on the left?",
+            "ground_truth": "black",
+            "options": [
+                "gray",
+                "purple",
+                "black",
+                "white"
+            ],
+            "clip_prediction": "black",
+            "llava_prediction": "black",
+            "group": "both_correct"
+        },
+        {
+            "question_id": 393282001,
+            "image_id": 393282,
+            "type": "counting",
+            "question": "How many giraffes are there?",
+            "ground_truth": "2",
+            "options": [
+                "1",
+                "2",
+                "5",
+                "3"
+            ],
+            "clip_prediction": "2",
+            "llava_prediction": "2",
+            "group": "both_correct"
+        },
+        {
+            "question_id": 393284009,
+            "image_id": 393284,
+            "type": "action",
+            "question": "What is the man doing?",
+            "ground_truth": "snowboarding",
+            "options": [
+                "playing tennis",
+                "running",
+                "riding",
+                "snowboarding"
+            ],
+            "clip_prediction": "snowboarding",
+            "llava_prediction": "snowboarding",
+            "group": "both_correct"
+        },
+        {
+            "question_id": 262148000,
+            "image_id": 262148,
+            "type": "location",
+            "question": "Where is he looking?",
+            "ground_truth": "down",
+            "options": [
+                "down",
+                "woods",
+                "inside building",
+                "on wall"
+            ],
+            "clip_prediction": "down",
+            "llava_prediction": "down",
+            "group": "both_correct"
+        },
+        {
+            "question_id": 131273001,
+            "image_id": 131273,
+            "type": "location",
+            "question": "Where is the dog looking at?",
+            "ground_truth": "outside",
+            "options": [
+                "outside",
+                "water",
+                "sidewalk",
+                "in room"
+            ],
+            "clip_prediction": "outside",
+            "llava_prediction": "outside",
+            "group": "both_correct"
+        },
+        {
+            "question_id": 524361002,
+            "image_id": 524361,
+            "type": "color",
+            "question": "What color are the bird's feathers?",
+            "ground_truth": "gray",
+            "options": [
+                "gray",
+                "yellow",
+                "white",
+                "red"
+            ],
+            "clip_prediction": "gray",
+            "llava_prediction": "gray",
+            "group": "both_correct"
+        },
+        {
+            "question_id": 42002,
+            "image_id": 42,
+            "type": "color",
+            "question": "What color is the flip flop?",
+            "ground_truth": "red",
+            "options": [
+                "green",
+                "red",
+                "orange",
+                "yellow"
+            ],
+            "clip_prediction": "red",
+            "llava_prediction": "red",
+            "group": "both_correct"
+        },
+        {
+            "question_id": 524621008,
+            "image_id": 524621,
+            "type": "object",
+            "question": "What animal is in the picture?",
+            "ground_truth": "giraffe",
+            "options": [
+                "zebra",
+                "bear",
+                "dog",
+                "giraffe"
+            ],
+            "clip_prediction": "giraffe",
+            "llava_prediction": "giraffe",
+            "group": "both_correct"
+        },
+        {
+            "question_id": 393271002,
+            "image_id": 393271,
+            "type": "counting",
+            "question": "How many people can you see in the picture?",
+            "ground_truth": "8",
+            "options": [
+                "4",
+                "8",
+                "9",
+                "10"
+            ],
+            "clip_prediction": "8",
+            "llava_prediction": "8",
+            "group": "both_correct"
+        },
+        {
+            "question_id": 524361000,
+            "image_id": 524361,
+            "type": "location",
+            "question": "Where is the bird?",
+            "ground_truth": "on metal",
+            "options": [
+                "beach",
+                "on wall",
+                "on metal",
+                "sidewalk"
+            ],
+            "clip_prediction": "on metal",
+            "llava_prediction": "on metal",
+            "group": "both_correct"
+        },
+        {
+            "question_id": 393282003,
+            "image_id": 393282,
+            "type": "counting",
+            "question": "How many giraffes can been seen?",
+            "ground_truth": "2",
+            "options": [
+                "2",
+                "1",
+                "3",
+                "6"
+            ],
+            "clip_prediction": "2",
+            "llava_prediction": "2",
+            "group": "both_correct"
+        },
+        {
+            "question_id": 1342039,
+            "image_id": 1342,
+            "type": "action",
+            "question": "What is the person doing?",
+            "ground_truth": "reading",
+            "options": [
+                "flying kite",
+                "walking",
+                "reading",
+                "standing"
+            ],
+            "clip_prediction": "reading",
+            "llava_prediction": "reading",
+            "group": "both_correct"
+        },
+        {
+            "question_id": 131089002,
+            "image_id": 131089,
+            "type": "counting",
+            "question": "How many are playing ball?",
+            "ground_truth": "1",
+            "options": [
+                "1",
+                "5",
+                "0",
+                "3"
+            ],
+            "clip_prediction": "1",
+            "llava_prediction": "1",
+            "group": "both_correct"
+        },
+        {
+            "question_id": 136002,
+            "image_id": 136,
+            "type": "object",
+            "question": "What kind of animal is shown?",
+            "ground_truth": "giraffe",
+            "options": [
+                "goat",
+                "sheep",
+                "bird",
+                "giraffe"
+            ],
+            "clip_prediction": "giraffe",
+            "llava_prediction": "giraffe",
+            "group": "both_correct"
+        },
+        {
+            "question_id": 524621028,
+            "image_id": 524621,
+            "type": "location",
+            "question": "Where is the giraffe looking?",
+            "ground_truth": "right",
+            "options": [
+                "on wall",
+                "on table",
+                "field",
+                "right"
+            ],
+            "clip_prediction": "right",
+            "llava_prediction": "right",
+            "group": "both_correct"
+        },
+        {
+            "question_id": 524621009,
+            "image_id": 524621,
+            "type": "object",
+            "question": "What kind of animal is this?",
+            "ground_truth": "giraffe",
+            "options": [
+                "giraffe",
+                "bear",
+                "cat",
+                "bird"
+            ],
+            "clip_prediction": "giraffe",
+            "llava_prediction": "giraffe",
+            "group": "both_correct"
+        },
+        {
+            "question_id": 393288002,
+            "image_id": 393288,
+            "type": "color",
+            "question": "What color is the church?",
+            "ground_truth": "brown",
+            "options": [
+                "brown",
+                "pink",
+                "orange",
+                "blue"
+            ],
+            "clip_prediction": "brown",
+            "llava_prediction": "brown",
+            "group": "both_correct"
+        },
+        {
+            "question_id": 262371001,
+            "image_id": 262371,
+            "type": "location",
+            "question": "Where is the cat sitting?",
+            "ground_truth": "backpack",
+            "options": [
+                "street",
+                "backpack",
+                "on floor",
+                "bike rack"
+            ],
+            "clip_prediction": "backpack",
+            "llava_prediction": "backpack",
+            "group": "both_correct"
+        },
+        {
+            "question_id": 262189000,
+            "image_id": 262189,
+            "type": "counting",
+            "question": "How many signs?",
+            "ground_truth": "4",
+            "options": [
+                "7",
+                "4",
+                "0",
+                "8"
+            ],
+            "clip_prediction": "4",
+            "llava_prediction": "4",
+            "group": "both_correct"
+        },
+        {
+            "question_id": 263696005,
+            "image_id": 263696,
+            "type": "action",
+            "question": "What are they doing in the rain?",
+            "ground_truth": "walking",
+            "options": [
+                "skiing",
+                "riding",
+                "standing",
+                "walking"
+            ],
+            "clip_prediction": "walking",
+            "llava_prediction": "walking",
+            "group": "both_correct"
+        },
+        {
+            "question_id": 393423005,
+            "image_id": 393423,
+            "type": "location",
+            "question": "Where is this scene taken?",
+            "ground_truth": "africa",
+            "options": [
+                "outside",
+                "africa",
+                "water",
+                "in room"
+            ],
+            "clip_prediction": "africa",
+            "llava_prediction": "africa",
+            "group": "both_correct"
+        },
+        {
+            "question_id": 262197011,
+            "image_id": 262197,
+            "type": "color",
+            "question": "What color is the building?",
+            "ground_truth": "brown",
+            "options": [
+                "brown",
+                "green",
+                "gray",
+                "blue"
+            ],
+            "clip_prediction": "brown",
+            "llava_prediction": "brown",
+            "group": "both_correct"
+        },
+        {
+            "question_id": 393284013,
+            "image_id": 393284,
+            "type": "object",
+            "question": "What is in the air?",
+            "ground_truth": "snowboarder",
+            "options": [
+                "snowboarder",
+                "bag",
+                "clock",
+                "purse"
+            ],
+            "clip_prediction": "snowboarder",
+            "llava_prediction": "snowboarder",
+            "group": "both_correct"
+        },
+        {
+            "question_id": 525021008,
+            "image_id": 525021,
+            "type": "action",
+            "question": "What is the man doing?",
+            "ground_truth": "sitting on motorcycle",
+            "options": [
+                "sitting on motorcycle",
+                "walking",
+                "reading",
+                "flying kite"
+            ],
+            "clip_prediction": "sitting on motorcycle",
+            "llava_prediction": "sitting on motorcycle",
+            "group": "both_correct"
+        },
+        {
+            "question_id": 283003,
+            "image_id": 283,
+            "type": "object",
+            "question": "What is in the cup?",
+            "ground_truth": "wine",
+            "options": [
+                "helmet",
+                "table",
+                "wine",
+                "cup"
+            ],
+            "clip_prediction": "wine",
+            "llava_prediction": "wine",
+            "group": "both_correct"
+        },
+        {
+            "question_id": 524577024,
+            "image_id": 524577,
+            "type": "location",
+            "question": "Where is the clock located?",
+            "ground_truth": "on building",
+            "options": [
+                "on building",
+                "on floor",
+                "inside building",
+                "backpack"
+            ],
+            "clip_prediction": "on building",
+            "llava_prediction": "on building",
+            "group": "both_correct"
+        }
+    ]
+}
