@@ -4,9 +4,9 @@ This project evaluates CLIP and LLaVA-1.5-7B on a balanced 500-question subset o
 
 The evaluation includes three experiments:
 
--E1: CLIP multiple-choice VQA
--E2: LLaVA multiple-choice VQA
--E3: LLaVA open-ended VQA
+- E1: CLIP multiple-choice VQA
+- E2: LLaVA multiple-choice VQA
+- E3: LLaVA open-ended VQA
 
 The dataset contains five question types: Color, Counting, Object, Action, and Location, with 100 questions per category.
 
