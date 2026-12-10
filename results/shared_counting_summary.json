@@ -1,0 +1,29 @@
+{
+    "total_shared_counting_failures": 26,
+    "characteristics": {
+        "occlusion": {
+            "count": 7,
+            "percentage": 26.9
+        },
+        "small_objects": {
+            "count": 12,
+            "percentage": 46.2
+        },
+        "crowded_scene": {
+            "count": 11,
+            "percentage": 42.3
+        },
+        "overlapping_objects": {
+            "count": 9,
+            "percentage": 34.6
+        },
+        "scope_sensitive": {
+            "count": 10,
+            "percentage": 38.5
+        },
+        "other": {
+            "count": 2,
+            "percentage": 7.7
+        }
+    }
+}
