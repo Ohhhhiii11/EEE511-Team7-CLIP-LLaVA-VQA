@@ -105,14 +105,14 @@ Model outputs may vary depending on the environment, model version, and generati
 
 Run the scripts from the project root directory in the following order:
 
-1. `build_vqa_mixed_500.py` — Prepare the 500-question dataset.
+1. `build_vqa_mixed_500.py` — Build the balanced 500-question dataset and generate four-option multiple-choice questions.
 2. `eval_clip_mixed.py` — Run E1.
 3. `eval_llava_mixed_mc.py` — Run E2.
 4. `eval_llava_mixed_open.py` — Run E3.
 5. `score_llava_open_final.py` — Compute Official VQA Accuracy for E3.
 6. `summarize_final_results.py` — Summarize the final results.
 7. `make_final_figures.py` — Generate the main experimental figures.
-8. `analyze_shared_counting_failures.py` — Extract the Counting questions answered incorrectly by both models.
-9. `summarize_shared_counting_failures.py` — Summarize the qualitative Counting annotations and generate the shared-failure figure.
+8. `analyze_shared_counting_failures.py` — Extract the Counting questions answered incorrectly by both models and collect the corresponding images for qualitative analysis.
+9. `summarize_shared_counting_failures.py` — Read the qualitative annotations in `shared_counting_annotations.json`, compute summary statistics, and generate the shared-failure analysis figure.
 
 The qualitative annotations used for the shared Counting failure analysis are stored in `results/shared_counting_annotations.json`.
